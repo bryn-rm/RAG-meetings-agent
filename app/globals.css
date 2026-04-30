@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: theme("colors.paper");
+  color: theme("colors.ink");
+  font-family: theme("fontFamily.sans");
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle paper grain — adds tactile depth without being noisy. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(26, 24, 20, 0.04) 1px, transparent 1px);
+  background-size: 3px 3px;
+  z-index: 0;
+}
+
+@layer components {
+  .prose-meeting {
+    @apply text-[15px] leading-relaxed text-ink;
+  }
+  .prose-meeting p {
+    @apply mb-3;
+  }
+  .prose-meeting h1,
+  .prose-meeting h2,
+  .prose-meeting h3 {
+    @apply font-serif font-medium text-ink mt-5 mb-2;
+  }
+  .prose-meeting h2 {
+    @apply text-lg;
+  }
+  .prose-meeting h3 {
+    @apply text-base;
+  }
+  .prose-meeting ul {
+    @apply list-disc pl-5 mb-3 space-y-1;
+  }
+  .prose-meeting ol {
+    @apply list-decimal pl-5 mb-3 space-y-1;
+  }
+  .prose-meeting code {
+    @apply font-mono text-[13px] bg-soft px-1 py-0.5 rounded;
+  }
+  .prose-meeting strong {
+    @apply font-semibold;
+  }
+  .prose-meeting blockquote {
+    @apply border-l-2 border-rule pl-4 italic text-muted my-3;
+  }
+}
+
+/* Streaming caret animation — the small detail that makes streaming feel alive. */
+.caret::after {
+  content: "▍";
+  display: inline-block;
+  margin-left: 1px;
+  color: theme("colors.accent");
+  animation: blink 1s steps(2, start) infinite;
+}
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
