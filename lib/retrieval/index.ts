@@ -1,8 +1,31 @@
 import { loadIndex } from "./loader";
-import { semanticSearchChunks, semanticSearchSummaries } from "./semantic";
+import { embedQueryText, semanticSearchChunks, semanticSearchSummaries } from "./semantic";
 import { keywordSearchChunks } from "./keyword";
 import { countTokens } from "../chunking";
-import type { ChunkHit, RetrievedSource, SummaryHit } from "../types";
+import type { ChunkHit, MeetingSummary, RetrievedSource, SummaryHit } from "../types";
+
+function formatStructuredSummary(meeting: MeetingSummary): string {
+  const parts: string[] = [
+    `**${meeting.title}**${meeting.date ? ` — ${meeting.date}` : ""}`,
+    `Participants: ${meeting.participants.join(", ")}`,
+    "",
+    meeting.shortSummary,
+  ];
+  if (meeting.topics.length) parts.push("", `Topics: ${meeting.topics.join(", ")}`);
+  if (meeting.decisions.length) {
+    parts.push("", "Decisions:");
+    for (const d of meeting.decisions) parts.push(`- ${d}`);
+  }
+  if (meeting.actionItems.length) {
+    parts.push("", "Action items:");
+    for (const a of meeting.actionItems) parts.push(`- ${a.owner}: ${a.task}`);
+  }
+  if (meeting.openQuestions.length) {
+    parts.push("", "Open questions:");
+    for (const q of meeting.openQuestions) parts.push(`- ${q}`);
+  }
+  return parts.join("\n");
+}
 
 export type RetrieveOptions = {
   semanticK?: number;
@@ -29,10 +52,15 @@ function normalize<T extends { score: number }>(
   const scores = items.map((i) => i.score);
   const min = Math.min(...scores);
   const max = Math.max(...scores);
-  const range = max - min || 1;
   const out = new Map<string, number>();
+  // When all scores are equal (or only one item), the range is 0 and division is undefined.
+  // Return 1.0 for all — they are all maximally relevant relative to each other.
+  if (max === min) {
+    for (const item of items) out.set(keyFn(item), 1.0);
+    return out;
+  }
   for (const item of items) {
-    out.set(keyFn(item), (item.score - min) / range);
+    out.set(keyFn(item), (item.score - min) / (max - min));
   }
   return out;
 }
@@ -69,13 +97,16 @@ export async function retrieveContext(
     filters,
   } = opts;
 
-  const idx = loadIndex();
+  const [idx, qEmb] = await Promise.all([
+    loadIndex(),
+    embedQueryText(query),
+  ]);
 
   // Run three searches in parallel. Keyword is sync but Promise.all-friendly.
   const [semanticHits, keywordHits, summaryHits] = await Promise.all([
-    semanticSearchChunks(query, semanticK),
-    Promise.resolve(keywordSearchChunks(query, keywordK)),
-    semanticSearchSummaries(query, summaryK),
+    semanticSearchChunks(qEmb, semanticK),
+    keywordSearchChunks(query, keywordK),
+    semanticSearchSummaries(qEmb, summaryK),
   ]);
 
   // Filter early so we don't waste budget on filtered-out meetings.
@@ -193,8 +224,8 @@ export async function retrieveContext(
     const matchedBySummary = bucket.chunkIds.length === 0 && bucket.summaryScore > 0;
     let summarySnippet: string | undefined;
     if (picked.length === 0 && matchedBySummary && meeting) {
-      // Surface the structured summary as a fallback excerpt.
-      summarySnippet = meeting.shortSummary;
+      // Surface the full structured summary (same format as getMeetingContext mode="summary").
+      summarySnippet = formatStructuredSummary(meeting);
       const snippetTokens = countTokens(summarySnippet);
       if (usedTokens + snippetTokens > maxTokens) break;
       usedTokens += snippetTokens;
@@ -219,10 +250,12 @@ export async function retrieveContext(
 }
 
 // List meetings by metadata only (no relevance ranking). For time/person-scoped queries.
-export function listMeetingsByMetadata(
+export async function listMeetingsByMetadata(
   filters: RetrieveOptions["filters"] & { titleContains?: string; limit?: number },
-): Array<{ meetingId: string; title: string; date?: string; participants: string[] }> {
-  const idx = loadIndex();
+): Promise<
+  Array<{ meetingId: string; title: string; date?: string; participants: string[] }>
+> {
+  const idx = await loadIndex();
   const limit = filters?.limit ?? 50;
   const out: Array<{ meetingId: string; title: string; date?: string; participants: string[] }> = [];
   for (const s of idx.summaries.values()) {
@@ -246,56 +279,36 @@ export function listMeetingsByMetadata(
       date: s.date,
       participants: s.participants,
     });
-    if (out.length >= limit) break;
   }
-  // Sort newest first.
+  // Sort newest first, then take the top `limit` entries.
   out.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  return out;
+  return out.slice(0, limit);
 }
 
 // Get a specific meeting in different detail modes.
-export function getMeetingContext(
+export async function getMeetingContext(
   meetingId: string,
   mode: "summary" | "relevant_chunks" | "full_transcript",
   query?: string,
-): {
+): Promise<{
   meetingId: string;
   title: string;
   date?: string;
   participants: string[];
   content: string;
   mode: string;
-} | null {
-  const idx = loadIndex();
+} | null> {
+  const idx = await loadIndex();
   const summary = idx.summaries.get(meetingId);
   if (!summary) return null;
 
   if (mode === "summary") {
-    const parts: string[] = [
-      `**${summary.title}**${summary.date ? ` — ${summary.date}` : ""}`,
-      `Participants: ${summary.participants.join(", ")}`,
-      "",
-      summary.shortSummary,
-    ];
-    if (summary.topics.length) parts.push("", `Topics: ${summary.topics.join(", ")}`);
-    if (summary.decisions.length) {
-      parts.push("", "Decisions:");
-      for (const d of summary.decisions) parts.push(`- ${d}`);
-    }
-    if (summary.actionItems.length) {
-      parts.push("", "Action items:");
-      for (const a of summary.actionItems) parts.push(`- ${a.owner}: ${a.task}`);
-    }
-    if (summary.openQuestions.length) {
-      parts.push("", "Open questions:");
-      for (const q of summary.openQuestions) parts.push(`- ${q}`);
-    }
     return {
       meetingId,
       title: summary.title,
       date: summary.date,
       participants: summary.participants,
-      content: parts.join("\n"),
+      content: formatStructuredSummary(summary),
       mode,
     };
   }

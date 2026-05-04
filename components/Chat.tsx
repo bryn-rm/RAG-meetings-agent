@@ -32,9 +32,11 @@ export function Chat() {
   });
 
   // Process the streamed `data` channel to extract sources + rolling summary updates.
+  // Only iterate newly-arrived events using a ref offset to avoid O(n²) re-processing.
   useEffect(() => {
     if (!data) return;
-    for (const chunk of data) {
+    for (let i = dataOffsetRef.current; i < data.length; i++) {
+      const chunk = data[i];
       if (
         chunk &&
         typeof chunk === "object" &&
@@ -51,6 +53,7 @@ export function Chat() {
         }
       }
     }
+    dataOffsetRef.current = data.length;
   }, [data]);
 
   const newChat = () => {
@@ -59,7 +62,11 @@ export function Chat() {
     setSources([]);
     setRewrittenQuery(null);
     setRollingSummary(null);
+    dataOffsetRef.current = 0;
   };
+
+  // Tracks how many data stream events have already been processed.
+  const dataOffsetRef = useRef(0);
 
   // Auto-scroll on new content.
   const scrollRef = useRef<HTMLDivElement>(null);

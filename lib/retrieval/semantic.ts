@@ -17,7 +17,7 @@ function cosine(a: Float32Array, b: Float32Array): number {
   return denom === 0 ? 0 : dot / denom;
 }
 
-async function embedQuery(query: string): Promise<Float32Array> {
+export async function embedQueryText(query: string): Promise<Float32Array> {
   const { embedding } = await embed({
     model: getEmbeddingModel(),
     value: query,
@@ -27,12 +27,12 @@ async function embedQuery(query: string): Promise<Float32Array> {
 
 // Top-k cosine over all chunk embeddings.
 export async function semanticSearchChunks(
-  query: string,
+  qEmb: Float32Array,
   k: number,
 ): Promise<ChunkHit[]> {
-  const idx = loadIndex();
+  if (k === 0) return [];
+  const idx = await loadIndex();
   if (idx.chunkOrder.length === 0) return [];
-  const qEmb = await embedQuery(query);
 
   // Maintain a small top-k heap. For ~30k chunks a full sort is also fine,
   // but the heap pattern keeps memory steady if we ever grow.
@@ -52,12 +52,12 @@ export async function semanticSearchChunks(
 
 // Top-k cosine over all meeting-summary embeddings.
 export async function semanticSearchSummaries(
-  query: string,
+  qEmb: Float32Array,
   k: number,
 ): Promise<SummaryHit[]> {
-  const idx = loadIndex();
+  if (k === 0) return [];
+  const idx = await loadIndex();
   if (idx.summaryOrder.length === 0) return [];
-  const qEmb = await embedQuery(query);
 
   const scored: Array<{ id: string; score: number }> = [];
   for (let i = 0; i < idx.summaryOrder.length; i++) {

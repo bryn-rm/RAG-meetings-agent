@@ -4,21 +4,59 @@ import {
   convertToCoreMessages,
   createDataStreamResponse,
 } from "ai";
+import { z } from "zod";
 import { getChatModel } from "@/lib/llm";
 import { rewriteToStandaloneQuery } from "@/lib/conversation/rewriteQuery";
 import { compressHistory } from "@/lib/conversation/summarizeHistory";
 import { retrieveContext } from "@/lib/retrieval";
 import { buildSystemPrompt } from "@/lib/prompts";
 import { agentTools } from "@/lib/agent/tools";
+import { loadIndex } from "@/lib/retrieval/loader";
+
+// Computed once per serverless instance — stable for the lifetime of the index.
+let _datasetDateRange: { earliest?: string; latest?: string } | null = null;
+async function getDatasetDateRange(): Promise<{ earliest?: string; latest?: string }> {
+  if (_datasetDateRange) return _datasetDateRange;
+  const idx = await loadIndex();
+  let earliest: string | undefined;
+  let latest: string | undefined;
+  for (const s of idx.summaries.values()) {
+    if (!s.date) continue;
+    if (!earliest || s.date < earliest) earliest = s.date;
+    if (!latest || s.date > latest) latest = s.date;
+  }
+  _datasetDateRange = { earliest, latest };
+  return _datasetDateRange;
+}
+
+const RequestSchema = z
+  .object({
+    messages: z
+      .array(
+        z.object({
+          role: z.enum(["user", "assistant"]),
+          content: z.string(),
+        }),
+      )
+      .min(1, "at least one message required"),
+    rollingSummary: z.string().nullable().optional(),
+  })
+  .refine(
+    (data) => data.messages[data.messages.length - 1].role === "user",
+    "last message must be from user",
+  );
 
 export const maxDuration = 60;
 
 export async function POST(req: Request) {
-  const body = await req.json();
-  const { messages: rawMessages, rollingSummary: prevSummary } = body as {
-    messages: Array<{ role: string; content: string }>;
-    rollingSummary?: string | null;
-  };
+  const parsed = RequestSchema.safeParse(await req.json());
+  if (!parsed.success) {
+    return new Response(
+      JSON.stringify({ error: "Invalid request", details: parsed.error.flatten() }),
+      { status: 400, headers: { "content-type": "application/json" } },
+    );
+  }
+  const { messages: rawMessages, rollingSummary: prevSummary } = parsed.data;
 
   const coreMessages: CoreMessage[] = convertToCoreMessages(
     rawMessages.map((m) => ({
@@ -77,10 +115,12 @@ export async function POST(req: Request) {
       }
 
       // 4. Build the system prompt with retrieved context baked in.
+      const datasetDateRange = await getDatasetDateRange();
       const system = buildSystemPrompt({
         rollingSummary,
         retrievedSources: sources,
         rewrittenQuery,
+        datasetDateRange,
       });
 
       // 5. Stream the response. Tools are available for follow-up retrieval.

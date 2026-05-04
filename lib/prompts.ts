@@ -4,8 +4,9 @@ export function buildSystemPrompt(opts: {
   rollingSummary: string | null;
   retrievedSources: RetrievedSource[];
   rewrittenQuery: string;
+  datasetDateRange?: { earliest?: string; latest?: string };
 }): string {
-  const { rollingSummary, retrievedSources, rewrittenQuery } = opts;
+  const { rollingSummary, retrievedSources, rewrittenQuery, datasetDateRange } = opts;
 
   const sourcesBlock = retrievedSources.length
     ? retrievedSources
@@ -29,7 +30,14 @@ export function buildSystemPrompt(opts: {
     ? `\n\n## Conversation continuity (NOT evidence)\nThis is a summary of earlier conversation turns, included only so you remember what the user has been asking about. **Do not cite this as evidence.** Ground all factual claims in the retrieved sources below.\n\n${rollingSummary}\n`
     : "";
 
+  const today = new Date().toISOString().slice(0, 10);
+  const datasetContext =
+    datasetDateRange?.earliest && datasetDateRange?.latest
+      ? `\n## Dataset context\nThe meeting corpus spans ${datasetDateRange.earliest} to ${datasetDateRange.latest}. Today's date is ${today}.\n`
+      : `\n## Dataset context\nToday's date is ${today}.\n`;
+
   return `You are an AI assistant for a meeting-transcripts corpus (Granola). Users ask questions about their meetings; your job is to answer using the retrieved meeting context, with citations.
+${datasetContext}
 
 ## How to use the context
 - The system has already run hybrid retrieval (semantic + keyword + meeting-summary search) on the rewritten query: "${rewrittenQuery}"

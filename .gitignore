@@ -8,3 +8,8 @@ data/raw/*
 !data/raw/.gitkeep
 *.log
 .DS_Store
+
+# Generated / build artifacts
+next-env.d.ts
+tsconfig.tsbuildinfo
+.vercel

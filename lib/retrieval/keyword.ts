@@ -2,8 +2,11 @@ import { bm25Search } from "./bm25";
 import { loadIndex } from "./loader";
 import type { ChunkHit } from "../types";
 
-export function keywordSearchChunks(query: string, k: number): ChunkHit[] {
-  const idx = loadIndex();
+export async function keywordSearchChunks(
+  query: string,
+  k: number,
+): Promise<ChunkHit[]> {
+  const idx = await loadIndex();
   const hits = bm25Search(idx.bm25Chunks, query, k);
   const out: ChunkHit[] = [];
   for (const h of hits) {

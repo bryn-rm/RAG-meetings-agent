@@ -18,6 +18,7 @@ import { z } from "zod";
 import { loadRawMeetings } from "./datasetAdapter";
 import { getUtilityModel, getEmbeddingModel } from "../lib/llm";
 import { countTokens } from "../lib/chunking";
+import { encodeEmbedding } from "../lib/retrieval/quantize";
 import type { MeetingSummary } from "../lib/types";
 
 const PROCESSED_DIR = join(process.cwd(), "data", "processed");
@@ -157,6 +158,7 @@ async function main() {
       .join("\n");
 
   const BATCH = 100;
+  let failedEmbeddings = 0;
   for (let i = 0; i < toEmbed.length; i += BATCH) {
     const batch = toEmbed.slice(i, i + BATCH);
     try {
@@ -165,15 +167,27 @@ async function main() {
         values: batch.map(embedText),
       });
       const lines = batch
-        .map((s, j) => JSON.stringify({ meetingId: s.meetingId, embedding: embeddings[j] }))
+        .map((s, j) =>
+          JSON.stringify({ meetingId: s.meetingId, emb: encodeEmbedding(embeddings[j]) }),
+        )
         .join("\n");
       appendFileSync(SUMMARY_EMB_PATH, lines + "\n");
       process.stdout.write(`\r  embedded ${i + batch.length}/${toEmbed.length}     `);
     } catch (e) {
+      failedEmbeddings += batch.length;
       console.error(`\n  batch failed: ${(e as Error).message}`);
     }
   }
   console.log("");
+
+  if (failures.length > 0) {
+    console.warn(`\n⚠ WARNING: ${failures.length} summaries failed to generate.`);
+    console.warn(`  Re-run \`npm run summarize\` to retry. Do not deploy until all succeed.`);
+  }
+  if (failedEmbeddings > 0) {
+    console.warn(`\n⚠ WARNING: ${failedEmbeddings} summaries failed to embed.`);
+    console.warn(`  Re-run \`npm run summarize\` to retry. Do not deploy until all succeed.`);
+  }
 
   // Final BM25 index over chunks already exists from ingest.ts; nothing to do here.
   console.log("");

@@ -34,3 +34,13 @@ export function getEmbeddingModel(): EmbeddingModel<string> {
 }
 
 export const EMBEDDING_DIMS = 1536; // text-embedding-3-small default
+
+// Judge model for eval — always Anthropic when available, OpenAI fallback otherwise.
+// JUDGE_MODEL env var overrides the default.
+export function getJudgeModel(): LanguageModel {
+  const model = process.env.JUDGE_MODEL || "claude-opus-4-7";
+  if (process.env.ANTHROPIC_API_KEY) {
+    return anthropic(model);
+  }
+  return openai(process.env.OPENAI_UTILITY_MODEL || "gpt-4o-mini");
+}

@@ -1,10 +1,11 @@
 import { tool } from "ai";
 import { z } from "zod";
 import {
-  retrieveContext,
   listMeetingsByMetadata,
   getMeetingContext,
 } from "../retrieval";
+import { embedQueryText, semanticSearchSummaries } from "../retrieval/semantic";
+import { loadIndex } from "../retrieval/loader";
 
 // Tools exposed to the model for follow-up retrieval after the automatic pass.
 // Note: semanticSearch and keywordSearch are intentionally NOT exposed —
@@ -25,23 +26,32 @@ export const agentTools = {
       participants: z.array(z.string()).optional(),
     }),
     execute: async ({ query, k, dateFrom, dateTo, participants }) => {
-      const sources = await retrieveContext(query, {
-        semanticK: 0, // skip chunk semantic — we want summary-level breadth
-        keywordK: 0,
-        summaryK: k,
-        maxMeetings: k,
-        maxChunksPerMeeting: 0,
-        maxTokens: 4000,
-        filters: { dateFrom, dateTo, participants },
-      });
-      // Re-fetch summaries directly so we always return the structured info.
-      return sources.map((s) => ({
-        meetingId: s.meetingId,
-        title: s.title,
-        date: s.date,
-        participants: s.participants,
-        summary: s.summarySnippet,
-      }));
+      const hasFilters = !!(dateFrom || dateTo || participants?.length);
+      const fetchK = hasFilters ? Math.max(k * 4, 40) : k;
+      const [qEmb, idx] = await Promise.all([embedQueryText(query), loadIndex()]);
+      const hits = await semanticSearchSummaries(qEmb, fetchK);
+
+      const results = [];
+      for (const hit of hits) {
+        const summary = idx.summaries.get(hit.meetingId);
+        if (!summary) continue;
+
+        if (dateFrom && summary.date && summary.date < dateFrom) continue;
+        if (dateTo && summary.date && summary.date > dateTo) continue;
+        if (participants?.length) {
+          const pSet = new Set(summary.participants.map((p) => p.toLowerCase()));
+          if (!participants.some((p) => pSet.has(p.toLowerCase()))) continue;
+        }
+
+        results.push({
+          meetingId: summary.meetingId,
+          title: summary.title,
+          date: summary.date,
+          participants: summary.participants,
+          summary: summary.shortSummary,
+        });
+      }
+      return results.slice(0, k);
     },
   }),
 
@@ -58,7 +68,7 @@ export const agentTools = {
       limit: z.number().int().min(1).max(50).default(20),
     }),
     execute: async (args) => {
-      return listMeetingsByMetadata(args);
+      return await listMeetingsByMetadata(args);
     },
   }),
 
@@ -74,10 +84,13 @@ export const agentTools = {
       query: z
         .string()
         .optional()
-        .describe("Required for 'relevant_chunks' mode to score against"),
+        .describe(
+          "Required for 'relevant_chunks' mode to score chunks against. " +
+          "If omitted in relevant_chunks mode, returns the first 10 chunks of the meeting in order.",
+        ),
     }),
     execute: async ({ meetingId, mode, query }) => {
-      const result = getMeetingContext(meetingId, mode, query);
+      const result = await getMeetingContext(meetingId, mode, query);
       if (!result) return { error: `Meeting ${meetingId} not found` };
       return result;
     },

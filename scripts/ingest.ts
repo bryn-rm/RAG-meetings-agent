@@ -15,6 +15,7 @@ import { loadRawMeetings } from "./datasetAdapter";
 import { chunkMeeting } from "../lib/chunking";
 import { getEmbeddingModel } from "../lib/llm";
 import { tokenize, buildBM25, serializeBM25, type BM25Doc } from "../lib/retrieval/bm25";
+import { encodeEmbedding } from "../lib/retrieval/quantize";
 import type { Chunk } from "../lib/types";
 
 const PROCESSED_DIR = join(process.cwd(), "data", "processed");
@@ -96,6 +97,7 @@ async function main() {
   }
 
   let done = existingIds.size;
+  let failedChunks = 0;
   await Promise.all(
     batches.map((batch) =>
       limit(async () => {
@@ -106,18 +108,25 @@ async function main() {
           });
           // Append to JSONL — appendFileSync is atomic per call.
           const lines = batch
-            .map((c, i) => JSON.stringify({ chunkId: c.chunkId, embedding: embeddings[i] }))
+            .map((c, i) =>
+              JSON.stringify({ chunkId: c.chunkId, emb: encodeEmbedding(embeddings[i]) }),
+            )
             .join("\n");
           appendFileSync(CHUNK_EMB_PATH, lines + "\n");
           done += batch.length;
           process.stdout.write(`\r  embedded ${done}/${allChunks.length}     `);
         } catch (e) {
+          failedChunks += batch.length;
           console.error(`\n  batch failed: ${(e as Error).message}`);
         }
       }),
     ),
   );
   console.log("");
+  if (failedChunks > 0) {
+    console.warn(`\n⚠ WARNING: ${failedChunks} chunks failed to embed.`);
+    console.warn(`  Re-run \`npm run ingest\` to retry. Do not deploy until all succeed.`);
+  }
 
   // Step 3: build BM25 index.
   console.log("→ Building BM25 index…");

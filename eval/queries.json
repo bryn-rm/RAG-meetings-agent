@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ret-01",
+    "category": "retrieval",
+    "query": "What pricing did Granola propose to Ramp, and what did Ramp still need to confirm?",
+    "expectedMeetingIds": ["659b81c4-5e11-406f-a60e-6f38314ef74f"],
+    "expectedAnswerKeywords": ["$25", "per user", "Ramp", "internal"],
+    "rubric": {
+      "correctness": "Answer should state that Granola proposed $25 per user per month for Ramp's enterprise tier, and that Ramp needed to confirm internal approval and expected user count. Bonus credit for mentioning the linked commitments (disabling model training on Ramp data, disabling shared links externally, and the insurance/60-day legal review).",
+      "requiredFacts": ["$25 per user per month", "Ramp internal approval"],
+      "forbiddenClaims": ["a different price", "the deal was signed"]
+    },
+    "notes": "The Oct 2024 Granola <> Ramp meeting has an unusually crisp pricing point that should be easy to retrieve and quote."
+  },
+  {
+    "id": "ret-02",
+    "category": "retrieval",
+    "query": "What did the engineering team decide about database backup retention in the Eng Circle?",
+    "expectedMeetingIds": ["12ecca81-bf68-450d-9aba-377637a3eb51"],
+    "expectedAnswerKeywords": ["backup", "30 days", "7 days", "Jim"],
+    "rubric": {
+      "correctness": "Answer should state that the team decided to increase database backup retention from 7 days to 30 days, and that Jim was assigned to make the change. Should reference the Dec 16 2024 Eng Circle meeting.",
+      "requiredFacts": ["7 days to 30 days", "Jim"],
+      "forbiddenClaims": ["a different retention period"]
+    },
+    "notes": "Three 'Eng Circle' meetings exist in the corpus. Only the Dec 16 2024 one made this specific decision; retrieval should disambiguate."
+  },
+  {
+    "id": "lat-01",
+    "category": "lateral",
+    "query": "How has Granola's relationship with Deepgram developed over time?",
+    "expectedMeetingIds": [
+      "c73a7ff1-41d6-4acd-9570-eb6e577b8ba1",
+      "69496ba5-5315-4b03-b589-df4ee3750ba6",
+      "72454729-0f61-42db-a213-012bb765892b",
+      "cb82b58a-7ab7-44a4-9111-548b3182a2d5"
+    ],
+    "expectedAnswerKeywords": ["Deepgram"],
+    "rubric": {
+      "correctness": "Answer should synthesize across multiple meetings spanning at least Mar 2024 to Feb 2025, characterizing the evolution of the relationship (initial contact through ongoing partnership). Should reference at least 3 of the 4 expected meetings explicitly.",
+      "requiredFacts": [],
+      "forbiddenClaims": ["meetings that did not happen", "outcomes not in the source meetings"]
+    },
+    "notes": "Four explicit Deepgram sync meetings exist spanning Mar 2024 through Feb 2025."
+  },
+  {
+    "id": "lat-02",
+    "category": "lateral",
+    "query": "What is the story of Granola's SOC 2 readiness work?",
+    "expectedMeetingIds": [
+      "a7a35b5a-0c53-4d9a-bd03-0f8b39c4b888",
+      "337cd1af-4680-4f30-90af-cd67c9bbb12d",
+      "d633d250-310d-4d77-927d-32b4dae345f0",
+      "1b18ffb9-9113-430f-8695-673a5f793095",
+      "c3baf274-bee5-4097-8d70-fe29dd3ec240",
+      "026faadb-1dac-48c1-af67-2eb408c4e5b8",
+      "f097d371-80e1-4d49-9403-8eed7029d4e1"
+    ],
+    "expectedAnswerKeywords": ["SOC 2", "pentest", "auditor"],
+    "rubric": {
+      "correctness": "Answer should describe a chronological arc of internal SOC 2 readiness work spanning roughly Jan-Apr 2025: security questionnaire walkthroughs, AWS security specialist consultation, choosing a security consultancy (Tradecraft), pentest vendor selection (Workstreet), bug bounty program setup (HackerOne), and meetings with the auditor. Should reference multiple distinct meetings, not just a single one. Should NOT focus solely on customer/sales calls that mention SOC 2 in passing.",
+      "requiredFacts": [],
+      "forbiddenClaims": ["completion of SOC 2 Type II certification (work was still in progress)"]
+    },
+    "notes": "Internal SOC 2 strategy meetings: security questionnaire walkthrough (Jan 15), AWS specialist (Feb 14), Tradecraft consultant (Feb 28), Pentest vendor decision (Mar 10), HackerOne bug bounty (Mar 13), Auditor meeting (Mar 13), Workstreet check-in (Apr 2). Many other meetings reference SOC 2 in passing; the rubric distinguishes internal-strategy meetings from sales-mention meetings."
+  },
+  {
+    "id": "open-01",
+    "category": "open-ended",
+    "query": "What recurring tensions or disagreements come up across the team's standups and engineering meetings?",
+    "expectedMeetingIds": [],
+    "expectedAnswerKeywords": [],
+    "rubric": {
+      "correctness": "Answer should identify 2-4 specific recurring tensions, each grounded in cited meetings. Examples that would be valid: pace of feature work vs. infrastructure/quality, hiring tradeoffs, on-call burden, prioritization of customer requests vs. roadmap. Each claim must be backed by a specific cited meeting. Generic claims ('the team sometimes disagrees about priorities') without specific grounding score low.",
+      "requiredFacts": [],
+      "forbiddenClaims": ["fabricated quotes", "tensions not actually evidenced in the cited sources", "unattributed broad characterizations"]
+    },
+    "notes": "Open-ended; no labeled meeting IDs. Judge focuses on groundedness and specificity."
+  },
+  {
+    "id": "open-02",
+    "category": "open-ended",
+    "query": "What are the most common concerns enterprise customers raise about Granola during sales conversations?",
+    "expectedMeetingIds": [],
+    "expectedAnswerKeywords": [],
+    "rubric": {
+      "correctness": "Answer should identify 3-5 distinct concern themes (e.g. data training opt-out, SOC 2 timeline, data retention, shared link access, SSO, model training on customer data) and back each with at least one specific cited meeting. Should reference at least 3 distinct enterprise/sales meetings.",
+      "requiredFacts": [],
+      "forbiddenClaims": ["concerns not actually raised in the cited meetings", "specific customer names tied to concerns not actually raised by them"]
+    },
+    "notes": "Open-ended but the corpus is rich with enterprise/sales calls. A good answer should comfortably synthesize across many meetings."
+  }
+]
