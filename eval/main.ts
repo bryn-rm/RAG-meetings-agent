@@ -7,9 +7,10 @@ import { computeMetrics } from "./metrics";
 import { judge } from "./judge";
 import { writeReport } from "./report";
 import { getChatModel, getJudgeModel } from "../lib/llm";
+import { loadIndex } from "../lib/retrieval/loader";
 
 const OUT_DIR = join("eval", "results");
-const JUDGE_CONCURRENCY = 3;
+const JUDGE_CONCURRENCY = 1;
 
 async function main() {
   const queries: EvalQuery[] = JSON.parse(
@@ -21,6 +22,9 @@ async function main() {
   mkdirSync(OUT_DIR, { recursive: true });
 
   // Phase 1: run the agent against all queries.
+  console.log("Warming index...");
+  await loadIndex();
+  console.log("Index loaded.");
   const runs = await runAll(queries);
 
   // Write raw run JSON for debugging.

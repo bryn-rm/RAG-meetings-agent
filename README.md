@@ -111,18 +111,68 @@ The structured fields make queries like *"what were the action items?"* answerab
 
 ## What I'd improve with more time
 
-1. **Eval harness** — held-out queries graded against expected meetings/answers. This is the thing I'd build first with another day. Without it, scoring weight tuning is guesswork. (This is what I do day-to-day at Perplexity; it's the first thing I'd reach for.)
-2. **MMR for open-ended queries** — when a user asks something like "what's the unspoken culture", the top-k semantic results are often redundant. MMR would force diversity.
-3. **Cross-encoder reranker** over the top ~30 candidates before packing. Latency cost ~150ms; quality win usually material.
-4. **Postgres + pgvector** as the storage backend. Retrieval is already isolated behind an interface; the swap is a single-file change.
-5. **Per-meeting topic embeddings** so `searchMeetingSummaries` can match on individual topics instead of one blended embedding.
-6. **Streaming citations into the UI** with hover-previews of the source excerpt (currently citations are inline markdown, sources are in the right panel).
+These are architectural and production-readiness improvements, not eval-driven priorities (those are in the Evaluation section below).
+
+1. **Cross-encoder reranker** over the top ~30 candidates before packing. Latency cost ~150ms; quality win usually material.
+2. **Postgres + pgvector** as the storage backend. Retrieval is already isolated behind an interface; the swap is a single-file change.
+3. **Per-meeting topic embeddings** so `searchMeetingSummaries` can match on individual topics instead of one blended embedding.
+4. **Streaming citations into the UI** with hover-previews of the source excerpt (currently citations are inline markdown, sources are in the right panel).
+5. **Auth and tenant isolation** for production deployment — the current system has no user identity or per-tenant access controls. The retrieval interface is already the right shape for a fetch-through API route with auth checks.
+6. **Map-reduce summarization** for transcripts that exceed the context limit — currently long transcripts are truncated before summarization. A map-reduce pass (summarize in chunks, then merge) would fix this for outlier meetings.
 7. **Tool: related meetings** — given a meeting ID, return others with shared participants or topics. Useful for "what else has come up around this".
 8. **Dataset-shape inspection step** automated — currently `npm run inspect:data` is manual; could auto-detect and warn on adapter mismatches.
 
 ## The hardest part
 
-**Open-ended queries** like "what's the unspoken culture of Granola?" — there's no clean retrieval target. The current approach: agent issues multiple semantic searches via `searchMeetingSummaries` with reformulated queries, dedupes by meeting_id. With more time I'd add MMR for diversity, topic clustering across the corpus, and a "scan-and-summarize" tool that samples meetings broadly. This is the category most likely to look weak in evaluation, and I want to be honest that one-shot RAG fundamentally struggles here.
+**Open-ended queries** like "what's the unspoken culture of Granola?" — there's no clean retrieval target. The current approach: agent issues multiple semantic searches via `searchMeetingSummaries` with reformulated queries, dedupes by meeting_id. The eval showed this works well when the agent iterates (`open-01`: 6 tool calls, scored 5/5/5), but breaks down when the agent treats initial retrieval as sufficient without iterating (`open-02`: 0 tool calls, hallucination flagged). With more time I'd add topic clustering across the corpus and a "scan-and-summarize" tool that samples meetings broadly to reduce reliance on the agent correctly self-assessing coverage.
+
+## Evaluation
+
+The system is evaluated against 6 hand-labeled queries spanning the three categories the brief calls out: retrieval, lateral, and open-ended. This is a directional smoke test, not a statistically robust benchmark; the goal is to surface concrete failure modes before tuning. The harness in `eval/`:
+
+- Computes recall@k and MRR against labeled expected meeting IDs (retrieval and lateral)
+- Uses an LLM-as-judge with per-category rubrics for correctness, groundedness, and coverage (the latest run used chat: GPT-5.5, judge: Claude Sonnet 4.6 via env-configured model settings)
+- Tracks specific failure modes: hallucination, fabricated citation, missed required fact, asserted forbidden claim, insufficient grounding, generic response
+
+Run with `npm run eval`. Results land in `eval/results/<timestamp>-report.md` and `.csv`.
+
+### Latest results
+
+Most recent local run, 2026-05-04T14:29:07Z:
+
+| Category | n | Recall@k | MRR | Correctness | Groundedness | Coverage |
+|---|---|---|---|---|---|---|
+| retrieval | 2 | 1.00 | 0.60 | 4.5 | 4.5 | n/a |
+| lateral | 2 | 0.00 | n/a | 4.5 | 4.0 | 4.5 |
+| open-ended | 2 | n/a | n/a | 4.5 | 4.0 | 5.0 |
+
+### What the eval revealed
+
+Three findings worth flagging explicitly, because the eval was built to surface this kind of thing:
+
+**1. Lateral retrieval misses on multi-meeting topics, and tool-use partially recovers.** On both lateral queries, the deterministic pre-retrieval pass returned Recall@k = 0 against the labeled meeting set. The agent then called `searchMeetingSummaries` six times each: it recovered the Deepgram arc well, but only partially recovered the SOC 2 arc. This is the constrained-tool-using design mostly working as intended — pre-retrieval is conservative, tools are the recovery path — but ideally pre-retrieval would surface obvious title matches like "Deepgram" without needing the model to iterate. The likely fix is a stronger title-and-topic boost in the meeting-level scoring; this is the kind of weight tuning the harness was built to validate.
+
+**2. `open-02` shows tool underuse leading to hallucination.** When the agent decided initial retrieval was sufficient, it answered from those 8 meetings without iterating — even though the query ("common enterprise customer concerns") would benefit from broader sampling. The judge flagged hallucinated attributions. By contrast, `open-01` triggered six tool calls and scored well. The pattern suggests the system prompt should push harder for tool use on broad/synthesis queries.
+
+**3. The SOC 2 lateral query (`lat-02`) mixed relevant security meetings with weaker sales-mention evidence.** The answer covered several useful internal/security meetings, but it also cited customer/sales calls where SOC 2 came up in passing and missed expected parts of the arc around Tradecraft, HackerOne, and the Workstreet pentest selection. The fix is either better metadata to distinguish internal-strategy meetings from sales-mention meetings (e.g. a meeting-type field), or a system-prompt instruction about preferring internal meetings for "story of X" queries.
+
+### Methodology notes
+
+The harness itself went through two iterations during development:
+- An early run revealed a `streamText` hanging issue in the runner. Fixed by switching to `generateText` — the eval has no UI consumer and doesn't need streaming.
+- The judge prompt was tuned to receive larger source excerpts (1500 chars vs. the initial 200) after the first complete run showed groundedness scores were artificially low due to evidence truncation. Anthropic rate limits then required dropping judge concurrency from 3 to 1.
+
+These iterations are part of why the eval matters — building it surfaced bugs that pure manual testing would have missed.
+
+### What the eval surfaced as next-fix priorities
+
+These are concrete and evidence-backed by the run above — not aspirational:
+
+- **Stronger title and topic boosts in pre-retrieval scoring.** The `lat-01` Deepgram query had four meetings whose titles contain "Deepgram"; none made the top 8 in initial retrieval (Recall@k = 0). The current title boost only fires when the full meeting title is a substring of the query, which almost never happens. Match the other direction (any distinctive title token appearing in the query) and weight it higher.
+- **System-prompt nudge to iterate on broad queries.** `open-02` got 0 tool calls and hallucinated; `open-01` got 6 tool calls and scored 5/4/5. The agent isn't reliably recognizing when initial retrieval is insufficient for category-level questions. A prompt instruction like "for broad questions spanning many meetings, search for additional meetings before answering" would likely close that gap.
+- **Meeting-type metadata to distinguish internal-strategy from sales-mention meetings.** `lat-02` mixed relevant security meetings with sales calls that mention SOC 2 in passing because nothing in the index distinguishes internal SOC 2 work meetings from customer calls where SOC 2 came up. A meeting-type field added during summary generation would let lateral queries about internal work filter out weaker sales mentions.
+- **Larger eval set with held-out splits.** Six queries surfaces direction but isn't enough to tune retrieval weights without overfitting. Twelve to twenty queries with a 50/50 dev/holdout split would let retrieval changes be validated on unseen queries.
+- **Variance estimation.** At n=6, single noisy runs skew the aggregate. Running each query 3x and reporting a mean with confidence interval would make week-over-week comparisons meaningful.
 
 ## Setup
 
@@ -172,7 +222,7 @@ The deterministic parts of the pipeline (adapter → chunking → BM25 tokenizat
 
 - **Frontend**: Next.js 15 (App Router), React 19, Tailwind, Vercel AI SDK `useChat`
 - **Backend**: Next.js API route, AI SDK `streamText` + `createDataStreamResponse` for in-stream source delivery
-- **LLM**: Claude Sonnet 4.5 or GPT-4o (env-switchable)
+- **LLM**: env-switchable chat and judge models via `LLM_PROVIDER` / model settings; the latest eval used GPT-5.5 for chat and Claude Sonnet 4.6 for judging
 - **Embeddings**: OpenAI `text-embedding-3-small`
 - **Indexing**: in-memory JSONL + hand-rolled BM25
 - **Deployment**: Vercel (the JSONL files live in the repo; total size depends on dataset)

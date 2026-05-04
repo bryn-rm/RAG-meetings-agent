@@ -11,7 +11,7 @@ export function getChatModel(): LanguageModel {
   const provider = (process.env.LLM_PROVIDER || "claude").toLowerCase();
   if (provider === "openai") {
     const model = process.env.OPENAI_CHAT_MODEL || "gpt-4o";
-    return openai(model);
+    return openai(model, { structuredOutputs: false });
   }
   // default: claude
   const model = process.env.CLAUDE_MODEL || "claude-sonnet-4-5";

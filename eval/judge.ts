@@ -131,9 +131,9 @@ function formatToolEvidence(run: RunResult): string {
         .join("\n");
       resultPreview = `[\n${items}\n]`;
     } else if (typeof tr.result === "string") {
-      resultPreview = tr.result.slice(0, 500) + (tr.result.length > 500 ? "…" : "");
+      resultPreview = tr.result.slice(0, 1500) + (tr.result.length > 1500 ? "…" : "");
     } else {
-      resultPreview = JSON.stringify(tr.result, null, 2).slice(0, 500);
+      resultPreview = JSON.stringify(tr.result, null, 2).slice(0, 1500);
     }
     return `### Tool call ${i + 1}: ${tr.toolName}\nArgs: ${args}\nReturned: ${resultPreview}`;
   });
@@ -145,7 +145,7 @@ function buildUserPrompt(query: EvalQuery, run: RunResult): string {
     .map((s, i) => {
       const header = `Source ${i + 1}: ${s.title}${s.date ? ` (${s.date})` : ""}`;
       const snippets = s.excerptSnippets
-        ?.map((snip) => `  "${snip}${snip.length >= 200 ? "…" : ""}"`)
+        ?.map((snip) => `  "${snip}${snip.length >= 1500 ? "…" : ""}"`)
         .join("\n");
       return snippets ? `${header}\n${snippets}` : header;
     })

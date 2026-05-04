@@ -1,0 +1,1550 @@
+[
+  {
+    "queryId": "ret-01",
+    "category": "retrieval",
+    "query": "What pricing did Granola propose to Ramp, and what did Ramp still need to confirm?",
+    "rewrittenQuery": "What pricing did Granola propose to Ramp, and what did Ramp still need to confirm?",
+    "retrievedSources": [
+      {
+        "meetingId": "311189b9-55ca-4f11-8d19-ce8660687878",
+        "title": "Bobbi Bachynski and Shreman Shrestha",
+        "date": "2025-04-30",
+        "score": 0.5712453437315099,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Them: Hey there.\nMe: Hey, Bobby.\nThem: How are you?\nMe: Good. Thanks. Little crazy. The ground office is we just launched iOS, like, forty five minutes ago. Like, our we didn't have an iOS app. And, w",
+          "Me: Yeah. I'll pause there. Happy to continue.\nThem: so sorry. Brandon does have access to that? Currently.\nMe: Thank you all.\nThem: Or are we not there yet?\nMe: Let me check. So, I mean, we manually ",
+          "Them: Well, I appreciate anything you can do to get us close. And we're just about at a thousand employees. So, I mean, I say two or 300. But similar to ramp, especially if I'm advocating I expect tha"
+        ]
+      },
+      {
+        "meetingId": "c0b2606e-51a0-463c-877b-6bf9007f0fc5",
+        "title": "15 Min Meeting between Shreman Shrestha and Aaron Baideme",
+        "date": "2025-03-26",
+        "score": 0.55,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Yeah. So on business, you'll be able to collaborate with your team We're launching like, essentially, we haven't called haven't decided on a name yet, but it'll be some version of, like, folders. "
+        ]
+      },
+      {
+        "meetingId": "d761fe08-a0ea-4a10-9dab-93f4c8376e97",
+        "title": "Granola / Brightwheel",
+        "date": "2025-01-28",
+        "score": 0.529859046533022,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Aaron, hey. How you doing? How's it going, Aaron? Yeah. Has he seen that yet? Took loads of time and we should Straight.\nThem: Yes.\nMe: I'm not sure. Okay. Great. Cool.\nThem: Yeah. We were on the "
+        ]
+      },
+      {
+        "meetingId": "509d3d7c-deaf-4efb-80c0-afb7320726d7",
+        "title": "Doordash / Granola",
+        "date": "2025-06-04",
+        "score": 0.49590419218036536,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Me: We don't have to. Contract off. A scale. One of the things.\nThem: If. If you think about it, right now Doordash is doing close to 26 POCs at this point in time. If you need to negotiate. Full term",
+          "Them: Got a classic, so, yeah. My understanding was we shared the PoC agreement. Normally. We don't sign, like a full blown agreement for POCs that do, like a free POC and stuff. That is why we create"
+        ]
+      },
+      {
+        "meetingId": "659b81c4-5e11-406f-a60e-6f38314ef74f",
+        "title": "Granola <> Ramp",
+        "date": "2024-10-02",
+        "score": 0.39373690466958655,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Me: I did that for him? 1st step 1. Go back to this. Yeah. What? Apple Hey. How Yoo doing? Good. Good. Nice. Is is Reyes joining us, or is it we just go eat he should be joining us. Let me just give h",
+          "And then we would over time build so that build it so that, I mean, you could select this, but people at ramp could often look at like, the links would work for people at ramp, basically, which I like",
+          "Rather than a 10 that we do for like, personal small time use. Yeah. So so we we do that pricing as well for you guys if that's alright. I think 25 should be okay. Let me double check with the right p"
+        ]
+      },
+      {
+        "meetingId": "9aca9449-b55c-474f-91f9-678a50a952c5",
+        "title": "Ergo Demo with Yash Dulla and Shre Shrestha",
+        "date": "2025-04-23",
+        "score": 0.3765745724118936,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: we're obviously granola. I don't know if you know. What we do, but we're, like, a note taking app.\nThem: Yep.\nMe: In an ideal world, love to have, like, a granola note link attached to every deal."
+        ]
+      },
+      {
+        "meetingId": "ab3d2f0a-add2-4cc1-b681-8b7750845077",
+        "title": "Nicolas Sierra Ramirez and Jonathan Kim",
+        "date": "2025-05-01",
+        "score": 0.3,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: Cyber, I guess, on Nico's point and sort of iterating with. There are different options here, right? Like there's. From our side, we can be quite flexible. I think if. We agree on a minimum. Vol"
+        ]
+      },
+      {
+        "meetingId": "97bca40f-1165-4a21-ad07-aeba91816180",
+        "title": "15 Min Meeting between Shreman Shrestha and Nikki Cornell",
+        "date": "2025-02-14",
+        "score": 0.29232070643232505,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: Yeah. So it sounds like granola is a little newer to the space, like, y'all have been around for A year or two years. What's the journey there?\nMe: Publicly since May, so we're talking nine mont"
+        ]
+      }
+    ],
+    "finalAnswer": "Granola proposed putting Ramp on its emerging **enterprise plan** at **$25 per user per month**, rather than the normal **$10/user/month** personal/small-team pricing. The higher price was tied to enterprise controls like disabling model/provider training on Ramp data and controlling shared links so they’d only work internally for Ramp users [Granola <> Ramp, 2024-10-02].\n\nRamp still needed to confirm two things:\n\n1. **Legal approval**: whether Ramp’s legal team was okay signing with a clause saying Granola would work toward the remaining contractual/security items—especially insurance—within about **60 days** [Granola <> Ramp, 2024-10-02].\n2. **Commercial/internal approval**: whether the **$25/user/month** price was acceptable to the relevant internal stakeholders, plus getting a clearer sense of **how many Ramp users/teams** would use Granola [Granola <> Ramp, 2024-10-02].\n\nSources:\n- [Granola <> Ramp, 2024-10-02]",
+    "toolCalls": [],
+    "toolResults": [],
+    "citedMeetingTitles": [
+      "Granola <> Ramp"
+    ],
+    "durationMs": 7350
+  },
+  {
+    "queryId": "ret-02",
+    "category": "retrieval",
+    "query": "What did the engineering team decide about database backup retention in the Eng Circle?",
+    "rewrittenQuery": "What did the engineering team decide about database backup retention in the Eng Circle?",
+    "retrievedSources": [
+      {
+        "meetingId": "12ecca81-bf68-450d-9aba-377637a3eb51",
+        "title": "🍪 Eng Circle",
+        "date": "2024-12-16",
+        "score": 0.9494066757924181,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "The thing We chatted with Jim today He's gonna fix the sync logic and this, like, Think Next month. Okay. So basically, like, we get things real stuff, which is nice. It's not actionable. Which is als",
+          "It's probably not going to do anything on delivery. There's the real thing is, like, basically Okay. It's probably not going to happen because you're not gonna have any usage. Our Should Which they Le",
+          "But you're always doing this. Wait. Are you trying to find somebody who doesn't like it? I'm just I think people like like it. Okay. I'm just thinking But are you showing the go? Should I should I kee"
+        ]
+      },
+      {
+        "meetingId": "3ce7e7f9-0835-4bc5-bfcd-6940aad7ffd6",
+        "title": "15 Min Meeting between Shreman Shrestha and Caleb Tennis",
+        "date": "2025-03-26",
+        "score": 0.6195503300327911,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Them: Okay. Sure. So let me let me tell it via a story. So in our space, which is regulated, right, we have we have a legal team who has set set some kind of understanding around how long we're gonna ",
+          "Them: We we don't do that in other products, but we we do we do want the ability to just make sure that stuff doesn't linger forever and and, you know, potentially, there's a future risk of if a data "
+        ]
+      },
+      {
+        "meetingId": "f003c9e0-99bf-49b8-968b-136565d84614",
+        "title": "Akhilesh Krishnan and Shreman Shrestha + Ryan Francis",
+        "date": "2025-06-02",
+        "score": 0.5283764414623879,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Me: You all really like at the moment? Just give it. That doesn't record. Audio doesn't have video. And so we want to take this breath, right? And I know it's probably not. I know. You said you just r",
+          "Me: I think Neuro is, like, a good, potentially, like, catalyst for us to make that. When, like, this week. Right. But I think the finer details really matter from a perspective of, like, essentially ",
+          "Me: Or what was said in team meeting. As long as you all are fine with that. Which it seems to be regulatory driven. Which I understand. I just want to make that very clear. Now. We are fine with that"
+        ]
+      },
+      {
+        "meetingId": "885a34b9-1daa-4382-9b1e-404afb59c20d",
+        "title": "15 Min Meeting between Shreman Shrestha and Caleb Tennis",
+        "date": "2025-03-26",
+        "score": 0.4924865417142566,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: I I'd be very happy for you to just tell me what you want, basically. Okay. Sure. So let me let me tell it via a story. So in our space, which is regulated, right, we have we have a legal team w"
+        ]
+      },
+      {
+        "meetingId": "6d01c1b1-04ec-4576-a554-53721b31d004",
+        "title": "Granola team plan between Granola and Jd miller",
+        "date": "2025-02-11",
+        "score": 0.4801664187728568,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Them: I like that. Yeah. That's very important.\nMe: and that's how we think about, like, business. You know, it is that, like, collaboration and, like, basically unlimited use of, like, granola that t",
+          "Me: Got us.\nThem: So that's a good model plan that you could essentially just tack on and Like a an add on cost that you may be able to get a high margin on compared to what your actual cost is on sto",
+          "Me: Got it. What would be the most important action for you if\nThem: Jo\nMe: seems like saving records and then being able to, like, self host it some capacity seems like the case. As of right now, we "
+        ]
+      },
+      {
+        "meetingId": "722292ea-519b-4ebb-8e2b-fe940ab4b454",
+        "title": "Shre / Andrew",
+        "date": "2025-02-17",
+        "score": 0.374611372960571,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: So I could also wire it up on my side where if there is some way for me to receive a webhook or a feed or any even if I would even take a and I don't I wouldn't say this for most use cases, but,"
+        ]
+      },
+      {
+        "meetingId": "4519c1c1-29b1-43cf-8c0d-ddf7e93b283c",
+        "title": "Database performance and lambda connection scaling issues for Google events table",
+        "date": "2025-05-08",
+        "score": 0.36111083377854225,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Me: I like to point out some the growth of your platform is pretty big. For example, we saw some. Marginal improvement in the vacuum. But the performance keeping growing and still keeping some limitat",
+          "Me: It looks like we started because. Of too many connections. And it was under high load. Right. We saw that TV loan was spiking. And one remedy that RDS would our do is just fail over or restart the",
+          "Me: That's why we're insisting on doing some sort of. Just restore another database instance and then. This database and then run a performance test and then see if we can agree. Okay? Partner or thir"
+        ]
+      }
+    ],
+    "finalAnswer": "In the Eng Circle, the team decided to increase **database backup retention from 7 days to 30 days**. The discussion framed this as a safeguard so they would “always have the data to recover,” especially around the holiday/on-call period. They clarified this applied to **the database backups only**, not other systems. Jim was assigned to “bump up backups” / “bump up the backups from 7 to 30 days” [🍪 Eng Circle, 2024-12-16].\n\nSources:\n- [🍪 Eng Circle, 2024-12-16]",
+    "toolCalls": [],
+    "toolResults": [],
+    "citedMeetingTitles": [
+      "🍪 Eng Circle"
+    ],
+    "durationMs": 4987
+  },
+  {
+    "queryId": "lat-01",
+    "category": "lateral",
+    "query": "How has Granola's relationship with Deepgram developed over time?",
+    "rewrittenQuery": "How has Granola's relationship with Deepgram developed over time?",
+    "retrievedSources": [
+      {
+        "meetingId": "d74878fa-1872-4c89-bbce-b4ecff38e7fe",
+        "title": "Granola team plan between Granola and Elmer Krauland",
+        "date": "2025-02-13",
+        "score": 0.5523089190978392,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: I said I don't know. It was database encryption level at AWS, what was the other question? I can grab an engineer after this. And, like, reply to you by end of day today.\nThem: It's just wondering"
+        ]
+      },
+      {
+        "meetingId": "740f3136-d1de-4788-b17c-467108b74c29",
+        "title": "SXSW - Chris on Venture panel",
+        "date": "2025-06-03",
+        "score": 0.43447627940458394,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Speaker A: Year where you took off time with the specific goal of finding something to found. But it wasn't your first company. First founded Socratic which was an AI powered tutor for high school and",
+          "Speaker A: And you mentioned sort of there's building for a big, big feature of granola and building for what it can do and also, you know, dealing with new problems that pop up all the time. How do y",
+          "Speaker C: It's definitely not far away. Only because on the flip side it's playing with trying to break a voice AI agent that were like backend was developed and frame and it totally was sarcastic. A"
+        ]
+      },
+      {
+        "meetingId": "a092b01c-9821-449b-b1c6-40caed6bb30a",
+        "title": "⭐ 20-min chat with Tikhon (Nico Escudero)",
+        "date": "2025-02-24",
+        "score": 0.35812448660220125,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: Hello there. How are you?\nMe: Hi, Nico. I'm good. How are you?\nThem: I believe it's five already. Yeah. Yeah.\nMe: Are you in London as well?\nThem: Our office is in Augustine.\nMe: Got it. Cool. C"
+        ]
+      },
+      {
+        "meetingId": "397eb721-0e80-4f50-8059-f752551b7f4c",
+        "title": "User Call: Vishal and  Sam Stephenson",
+        "date": "2025-04-11",
+        "score": 0.3564464102639238,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: Hello?\nMe: Hey, Vishal.\nThem: Hey. Hassan, how are doing?\nMe: Not bad. Not bad. How are you?\nThem: I'm good. Thank you.\nMe: Good. Are you are you in the world? Is this your morning, evening? Sam"
+        ]
+      },
+      {
+        "meetingId": "f23a6762-7e5c-415d-b04a-75bdc312f126",
+        "title": "Folders user interview: Ángela",
+        "date": "2025-05-28",
+        "score": 0.35290645272634613,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: Hello.\nMe: Hey, Angela. How are you doing?\nThem: Pretty good. I'm also a pm and I'm also doing user research all day long. And listen, I'm here to deliver the goods.\nMe: Yes. We love it. Thank y"
+        ]
+      },
+      {
+        "meetingId": "0105417a-8d5b-4b88-a0e9-43757ea5dc28",
+        "title": "Notes Comparison: Brandon and Jo Barrow",
+        "date": "2025-06-02",
+        "score": 0.3177240928025653,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: I can show you. What it looks like. Maybe.\nMe: Are you logged in with this email address? Yes.\nThem: The january one.\nMe: Okay?\nThem: Yeah.\nMe: Go email.\nThem: You can see how it has our meeting"
+        ]
+      },
+      {
+        "meetingId": "7aa1f7fc-a39d-4355-816f-ae8878edf241",
+        "title": "Fynd - shwetakanungo@gofynd.com and Ryan Francis",
+        "date": "2025-05-29",
+        "score": 0.3019237056726373,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Hi.\nThem: Ryan.\nMe: Hey, Rahul. And straight up.\nThem: Ryan, one second. Just one second. Hi, Ryan. Ryan, hi. I have with me Vishal and Shwetak. And I am also there on the call today. Unfortunatel"
+        ]
+      },
+      {
+        "meetingId": "8c4a162c-d65f-4e93-8847-4d79875b4d01",
+        "title": "Robert, Jo, Ziv",
+        "date": "2025-04-29",
+        "score": 0.27492713692564963,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Hello? Hey. Hello? Hey, Hazel. How are you? Good. I know you. Good. Thank you for being able to make a call in such short notice. You're flying out tomorrow, you said? Yeah, I'm planning for two w"
+        ]
+      }
+    ],
+    "finalAnswer": "Granola’s relationship with Deepgram appears to have evolved in four stages:\n\n1. **Early vendor/customer relationship around transcription costs and limits — Mar 2024**  \n   Granola was already using Deepgram for real-time meeting transcription, but the conversation was still exploratory/commercial: Sam raised that transcription was a major cost driver and asked about pricing tiers, startup credits, concurrency ceilings, and diarization quality. Deepgram was explaining plans and following up on technical capacity limits rather than operating as a deeply embedded strategic partner yet [Granola <> Deepgram, 2024-03-28].\n\n2. **Commercial negotiation and contract formalization — Oct 2024**  \n   By October, the relationship had moved into contract and commitment discussions. The teams were negotiating pricing, usage commitments, overage mechanics, MSA/order-form details, and legal review. Product roadmap items like Nova 3 language support and keyword boosting were also part of the discussion, suggesting Deepgram had become an important production vendor whose roadmap mattered to Granola [Deepgram + Granola Sync, 2024-10-08].\n\n3. **Operational dependency and scaling pressure — Feb 2025**  \n   By February 2025, Deepgram was clearly core infrastructure for Granola. Granola emphasized that transcription reliability was central to the product, and rate-limit/concurrency behavior had caused real issues. The conversations expanded beyond pricing into reliability, multilingual support, downsampling quality, speaker identification, traffic-pattern sharing, and whether Granola should use standard API limits, dedicated/managed infrastructure, or self-hosting [Deepgram / Granola Sync, 2025-02-10].\n\n4. **Strategic capacity/pricing planning, with self-hosting as a serious option — Feb 2025**  \n   A few days later, the relationship was focused on Granola’s expected growth and how Deepgram could support very large volumes. Deepgram was preparing total-cost-of-ownership estimates and pricing options, while Granola evaluated guaranteed vs. best-effort concurrency and longer-term infrastructure paths such as AWS/on-prem/self-hosted or Deepgram-managed deployment. This shows the relationship had become a strategic infrastructure planning conversation, not just vendor support [Granola + Deepgram | Sync, 2025-02-13].\n\n5. **Enterprise/privacy implications surfaced through customers — Feb 2025**  \n   Deepgram also became part of Granola’s enterprise compliance story. In a customer-facing/legal discussion, Granola discussed Deepgram’s model-training behavior and the goal of opting all users out of training if possible. That suggests Deepgram’s data practices were increasingly relevant to Granola’s enterprise sales and contractual positioning [Granola team plan between Granola and Leo Oliveira, 2025-02-20].\n\n**Overall:** Granola’s relationship with Deepgram developed from a relatively standard transcription-provider relationship—focused on pricing, credits, diarization, and usage limits—into a critical infrastructure partnership involving contract commitments, reliability guarantees, capacity planning, multilingual roadmap alignment, potential dedicated/self-hosted deployment, and enterprise data/privacy requirements.\n\nSources:\n- [Granola <> Deepgram, 2024-03-28]\n- [Deepgram + Granola Sync, 2024-10-08]\n- [Deepgram / Granola Sync, 2025-02-10]\n- [Granola + Deepgram | Sync, 2025-02-13]\n- [Granola team plan between Granola and Leo Oliveira, 2025-02-20]",
+    "toolCalls": [
+      {
+        "name": "searchMeetingSummaries",
+        "args": {
+          "query": "Deepgram Granola relationship partnership transcription provider over time Deepgram",
+          "k": 10
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "c73a7ff1-41d6-4acd-9570-eb6e577b8ba1",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "69496ba5-5315-4b03-b589-df4ee3750ba6",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "72454729-0f61-42db-a213-012bb765892b",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "cb82b58a-7ab7-44a4-9111-548b3182a2d5",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "723f187e-96ce-4eb7-8b73-e08c707d6b35",
+          "mode": "summary"
+        }
+      }
+    ],
+    "toolResults": [
+      {
+        "toolName": "searchMeetingSummaries",
+        "args": {
+          "query": "Deepgram Granola relationship partnership transcription provider over time Deepgram",
+          "k": 10
+        },
+        "result": [
+          {
+            "meetingId": "72454729-0f61-42db-a213-012bb765892b",
+            "title": "Deepgram / Granola Sync",
+            "date": "2025-02-10",
+            "participants": [
+              "Sam Stephenson",
+              "Dustin Shubert",
+              "Jonathan Hughes",
+              "Vas Zhovner"
+            ],
+            "summary": "The meeting focused on Granola’s use of Deepgram for real-time transcription, especially around multilingual support, rate limits/concurrency, and possible longer-term infrastructure options. Deepgram confirmed Nova 3 is available and discussed future multilingual rollout, while Granola emphasized that transcription reliability is core to the product and that current rate-limit behavior has caused issues. Both sides agreed to follow up on pricing, downsampling impact, and possible self-hosted or dedicated deployment paths."
+          },
+          {
+            "meetingId": "c73a7ff1-41d6-4acd-9570-eb6e577b8ba1",
+            "title": "Granola <> Deepgram",
+            "date": "2024-03-28",
+            "participants": [
+              "Sam Stephenson",
+              "Danny Kim",
+              "Chris Pedregal"
+            ],
+            "summary": "The call focused on Granola’s current and projected use of Deepgram for real-time meeting transcription, with Sam explaining that transcription is a major cost driver and asking about pricing, startup credits, and concurrency limits. Danny outlined the pay-as-you-go, growth, and enterprise pricing tiers, and agreed to follow up with more details on the startup program and technical capacity limits. They also discussed diarization quality and Deepgram’s recent Aura text-to-speech launch."
+          },
+          {
+            "meetingId": "69496ba5-5315-4b03-b589-df4ee3750ba6",
+            "title": "Deepgram + Granola Sync",
+            "date": "2024-10-08",
+            "participants": [
+              "Sam Stephenson",
+              "Chris Pedregal",
+              "Dustin Shubert",
+              "Jonathan Hughes"
+            ],
+            "summary": "The meeting focused on finalizing commercial terms and contract details for Deepgram/Granola’s usage, including pricing, commitment levels, and what happens if committed funds are exhausted before the term ends. The team also discussed product scope questions such as Nova 3 language support and keyword boosting, plus a request to review the latest MSA and sample order form before legal review."
+          },
+          {
+            "meetingId": "cb82b58a-7ab7-44a4-9111-548b3182a2d5",
+            "title": "Granola + Deepgram | Sync",
+            "date": "2025-02-13",
+            "participants": [
+              "Sam Stephenson",
+              "Dustin Shubert",
+              "Vas Zhovner",
+              "Jonathan Hughes"
+            ],
+            "summary": "The meeting focused on pricing and capacity planning for Granola’s expected growth in transcription usage, especially how to structure concurrency and commercial terms for a large upcoming volume. Deepgram explained the pricing model, the difference between guaranteed and best-effort concurrency, and potential ways to reduce sticker shock while Granola evaluates longer-term options such as self-hosted or managed deployment. They also discussed Nova 3, keyword support, and how to estimate total cost of ownership for AWS-based deployment."
+          },
+          {
+            "meetingId": "723f187e-96ce-4eb7-8b73-e08c707d6b35",
+            "title": "Granola team plan between Granola and Leo Oliveira",
+            "date": "2025-02-20",
+            "participants": [
+              "Shreman Shrestha",
+              "Leo",
+              "Jo Barrow",
+              "Matt Dickson",
+              "Tom Ladds"
+            ],
+            "summary": "The meeting covered Granola’s fit for recruiting workflows, especially how meeting transcripts and templates could support after-call tasks like summaries and CRM-ready outputs. The second half focused on legal/privacy terms around model training, with agreement to align contract language to a source-of-truth table and to pursue legal review. They also discussed Deepgram’s training behavior and the possibility of opting all users out of training."
+          },
+          {
+            "meetingId": "ddda29f8-17bb-4517-91ad-2f02ffea24c9",
+            "title": "15 Min Meeting between Shreman Shrestha and Johan Uhle",
+            "date": "2025-03-17",
+            "participants": [
+              "Shreman Shrestha",
+              "Johan Uhle"
+            ],
+            "summary": "Shreman and Johan discussed Granola’s consent notifications, data handling, training policies, deletion requests, SOC 2 status, pricing, and sharing/export workflows. Johan explained Gigs’ concerns about consent visibility, transcript retention, and whether data is used for model training, while Shreman described Granola’s current plans and limitations, including manual deletion and enterprise vs. business differences."
+          },
+          {
+            "meetingId": "7f50125f-cb02-4572-a4e1-09b873fd91ec",
+            "title": "Granola real-time transcription feature demo",
+            "date": "2025-03-31",
+            "participants": [
+              "Tikhon Belousko"
+            ],
+            "summary": "The conversation was a demo of Granola’s real-time transcription feature and how it helps users catch up during a call by asking what they missed. It also covered how Granola can be instructed during the meeting to include specific sections in the summary, such as follow-up action items."
+          },
+          {
+            "meetingId": "2409ae91-1947-44aa-b9b1-9fcadc4fc7b9",
+            "title": "Granola <> Jonathan Awad",
+            "date": "2025-01-16",
+            "participants": [
+              "Chris Pedregal",
+              "Jonathan Awad"
+            ],
+            "summary": "Chris Pedregal and Jonathan Awad discussed product feedback for Granola, with Jonathan comparing it favorably to Rewind. The main themes were notification persistence/timing, end-of-meeting detection, transcript sharing/full transcript access, and several sales-focused workflow ideas tied to HubSpot, templates, and automated follow-up emails. Jonathan emphasized that Granola’s transcription and summaries are the hard part and suggested building on that with lightweight sales workflows."
+          },
+          {
+            "meetingId": "7c933d95-7e59-487f-8c67-b2ba38db05cf",
+            "title": "Granola team plan between Granola and William Wnekowicz",
+            "date": "2025-02-05",
+            "participants": [
+              "Sam Stephenson",
+              "Jo Barrow",
+              "Will",
+              "Shreman Shrestha",
+              "Jay",
+              "Mood"
+            ],
+            "summary": "The meeting focused on Granola’s enterprise and admin functionality, especially data retention, discoverability, audit logging, and transcript access tracking. The conversation also covered Granola’s audio/transcription architecture, consent and recording-law compliance, and future plans for enterprise sales and hiring. A later internal debrief discussed how the call went, potential improvements for future customer conversations, and a few follow-up hiring/pricing considerations."
+          },
+          {
+            "meetingId": "d74878fa-1872-4c89-bbce-b4ecff38e7fe",
+            "title": "Granola team plan between Granola and Elmer Krauland",
+            "date": "2025-02-13",
+            "participants": [
+              "Shreman Shrestha",
+              "Jo Barrow",
+              "Ocs",
+              "Amulex Admin"
+            ],
+            "summary": "The meeting focused on Granola’s security, data storage, compliance posture, and product controls for a regulated customer. The customer asked about transcript storage, audio handling, encryption, model-training separation, MFA, link sharing, SOC 2 timing, and Windows support. Granola explained current behavior and several upcoming features, and agreed to follow up on the encryption details."
+          }
+        ]
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "c73a7ff1-41d6-4acd-9570-eb6e577b8ba1",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "c73a7ff1-41d6-4acd-9570-eb6e577b8ba1",
+          "title": "Granola <> Deepgram",
+          "date": "2024-03-28",
+          "participants": [
+            "Sam Stephenson",
+            "Danny Kim",
+            "Chris Pedregal"
+          ],
+          "content": "**Granola <> Deepgram** — 2024-03-28\nParticipants: Sam Stephenson, Danny Kim, Chris Pedregal\n\nThe call focused on Granola’s current and projected use of Deepgram for real-time meeting transcription, with Sam explaining that transcription is a major cost driver and asking about pricing, startup credits, and concurrency limits. Danny outlined the pay-as-you-go, growth, and enterprise pricing tiers, and agreed to follow up with more details on the startup program and technical capacity limits. They also discussed diarization quality and Deepgram’s recent Aura text-to-speech launch.\n\nTopics: pricing, startup program, transcription costs, concurrency limits, diarization, enterprise scaling, Aura launch\n\nAction items:\n- Danny Kim: Follow up with information on the startup program application and eligibility.\n- Danny Kim: Check with a colleague/dev team for clarity on concurrency limits and potential ceiling at higher usage levels.\n- Danny Kim: Send any relevant documentation that helps explain concurrency limits.\n- Sam Stephenson: Consider using Deepgram's GitHub community for troubleshooting diarization issues.\n\nOpen questions:\n- What is the exact concurrency ceiling for Granola’s use case on the growth plan versus enterprise plan?\n- How does the startup program application work, and is Granola eligible?\n- What usage level would trigger a need to move from pay-as-you-go to growth or enterprise pricing?\n- Why is diarization producing many incorrect speakers in some meetings, and is the improved diarizer being used?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "69496ba5-5315-4b03-b589-df4ee3750ba6",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "69496ba5-5315-4b03-b589-df4ee3750ba6",
+          "title": "Deepgram + Granola Sync",
+          "date": "2024-10-08",
+          "participants": [
+            "Sam Stephenson",
+            "Chris Pedregal",
+            "Dustin Shubert",
+            "Jonathan Hughes"
+          ],
+          "content": "**Deepgram + Granola Sync** — 2024-10-08\nParticipants: Sam Stephenson, Chris Pedregal, Dustin Shubert, Jonathan Hughes\n\nThe meeting focused on finalizing commercial terms and contract details for Deepgram/Granola’s usage, including pricing, commitment levels, and what happens if committed funds are exhausted before the term ends. The team also discussed product scope questions such as Nova 3 language support and keyword boosting, plus a request to review the latest MSA and sample order form before legal review.\n\nTopics: pricing, commitment levels, contract terms, Nova 3 multilingual support, keyword boosting, MSA review, legal review\n\nAction items:\n- Deepgram: Send the latest MSA and a sample order form, plus pricing options (including a lower-rate option if finance approves).\n- Granola: Review the latest contract and check prior lawyer comments for any issues to raise.\n- Granola: Confirm whether to proceed with legal review and redlines after reviewing the updated contract.\n- Both teams: Hold a follow-up sync on Thursday at 4:15 PM Granola time (8:15 PM Dustin/Austin time).\n\nOpen questions:\n- Whether finance will approve a lower rate around 0.13–0.135 per hour.\n- Whether Granola will increase its commitment to 250k or 300k if pricing improves.\n- Which prior lawyer comments are still relevant under the updated terms.\n- How overage billing would apply if committed funds are exhausted before term end and whether an early renewal or co-term amendment would be preferred.",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "72454729-0f61-42db-a213-012bb765892b",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "72454729-0f61-42db-a213-012bb765892b",
+          "title": "Deepgram / Granola Sync",
+          "date": "2025-02-10",
+          "participants": [
+            "Sam Stephenson",
+            "Dustin Shubert",
+            "Jonathan Hughes",
+            "Vas Zhovner"
+          ],
+          "content": "**Deepgram / Granola Sync** — 2025-02-10\nParticipants: Sam Stephenson, Dustin Shubert, Jonathan Hughes, Vas Zhovner\n\nThe meeting focused on Granola’s use of Deepgram for real-time transcription, especially around multilingual support, rate limits/concurrency, and possible longer-term infrastructure options. Deepgram confirmed Nova 3 is available and discussed future multilingual rollout, while Granola emphasized that transcription reliability is core to the product and that current rate-limit behavior has caused issues. Both sides agreed to follow up on pricing, downsampling impact, and possible self-hosted or dedicated deployment paths.\n\nTopics: transcription quality, multilingual support, rate limits and concurrency, speaker identification, downsampling, self-hosted deployment, pricing and renewal\n\nAction items:\n- Deepgram: Send Nova 3 documentation and access details, including how to test it in console.\n- Deepgram: Follow up with pricing expectations and options for higher concurrency support over a longer-term agreement.\n- Deepgram: Check whether downsampling is currently done on Deepgram’s processing side or Granola’s side, and report back.\n- Deepgram: Provide data on how downsampling affects transcription quality, ideally using Granola meeting data or a quality range across different downsampling levels.\n- Deepgram: Share self-hosting documentation and Helm charts for review.\n- Deepgram: Set up a follow-up discussion with a product manager about dedicated or self-hosted deployment options.\n- Granola: Review Nova 3 documentation and test it in the console.\n- Granola: Review self-hosting materials and evaluate possible longer-term deployment paths.\n- Granola: Share more traffic pattern data with Deepgram to help with scaling and capacity planning.\n\nOpen questions:\n- What are the exact rate limits, concurrency limits, and lead time required for Granola’s expected usage?\n- How much quality loss, if any, occurs when audio is downsampled to 6 kHz or other sample rates?\n- What is the best long-term model for Granola: standard API usage with higher limits, early renewal, isolated managed service, or self-hosted deployment?\n- How should multilingual traffic be handled for English users versus non-English users once Nova 3 multilingual support is fully available?\n- Is there a practical speaker identification / diarization approach Deepgram can support, or should Granola use a separate provider?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "cb82b58a-7ab7-44a4-9111-548b3182a2d5",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "cb82b58a-7ab7-44a4-9111-548b3182a2d5",
+          "title": "Granola + Deepgram | Sync",
+          "date": "2025-02-13",
+          "participants": [
+            "Sam Stephenson",
+            "Dustin Shubert",
+            "Vas Zhovner",
+            "Jonathan Hughes"
+          ],
+          "content": "**Granola + Deepgram | Sync** — 2025-02-13\nParticipants: Sam Stephenson, Dustin Shubert, Vas Zhovner, Jonathan Hughes\n\nThe meeting focused on pricing and capacity planning for Granola’s expected growth in transcription usage, especially how to structure concurrency and commercial terms for a large upcoming volume. Deepgram explained the pricing model, the difference between guaranteed and best-effort concurrency, and potential ways to reduce sticker shock while Granola evaluates longer-term options such as self-hosted or managed deployment. They also discussed Nova 3, keyword support, and how to estimate total cost of ownership for AWS-based deployment.\n\nTopics: pricing, concurrency, capacity planning, Nova 3, keywords, total cost of ownership, AWS deployment\n\nDecisions:\n- They will reconvene on Monday at the same time.\n- Deepgram will prepare and send a TCO estimate based on the shared volume/concurrency assumptions.\n\nAction items:\n- Deepgram: Work with the team to build a total cost of ownership estimate for the projected usage, likely using the 50 million hours / concurrency row from the shared spreadsheet.\n- Deepgram: Follow up with more pricing options and possible ways to reduce the concurrency-related cost.\n- Sam Stephenson: Talk to Granola’s team about the proposed pricing structure and concurrency assumptions.\n\nOpen questions:\n- What pricing structure can bring down the concurrency cost while fitting Granola’s projected growth?\n- What would the cost look like for running on-prem, self-hosted, or Deepgram-managed deployment?\n- What is the split between model opt-out usage and other usage under the current contract?\n- How should the concurrency cap be documented and what exact burst behavior is covered by the up-to-2x best-effort allowance?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "723f187e-96ce-4eb7-8b73-e08c707d6b35",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "723f187e-96ce-4eb7-8b73-e08c707d6b35",
+          "title": "Granola team plan between Granola and Leo Oliveira",
+          "date": "2025-02-20",
+          "participants": [
+            "Shreman Shrestha",
+            "Leo",
+            "Jo Barrow",
+            "Matt Dickson",
+            "Tom Ladds"
+          ],
+          "content": "**Granola team plan between Granola and Leo Oliveira** — 2025-02-20\nParticipants: Shreman Shrestha, Leo, Jo Barrow, Matt Dickson, Tom Ladds\n\nThe meeting covered Granola’s fit for recruiting workflows, especially how meeting transcripts and templates could support after-call tasks like summaries and CRM-ready outputs. The second half focused on legal/privacy terms around model training, with agreement to align contract language to a source-of-truth table and to pursue legal review. They also discussed Deepgram’s training behavior and the possibility of opting all users out of training.\n\nTopics: recruiting workflows, meeting transcription, templates and CRM output, legal terms, data/model training, Deepgram, enterprise positioning\n\nDecisions:\n- Use the agreed table as the source of truth for model-training language in contracts and terms.\n- Email Gunther to review and update terms of service, order forms, and related legal documents.\n- Aim to opt all users out of model training if possible, including on Deepgram.\n- Keep the current setup for now if full opt-out is not available.\n\nAction items:\n- Me: Email Gunther with the agreed table and ask for review/update of terms of service, order forms, and related legal documents.\n- Them: Talk with Deepgram about opting everyone out of training and report back on feasibility.\n- Me: Follow up on enterprise page, legal terms, homepage changes, and pricing page priorities.\n\nOpen questions:\n- Can Granola support recruiter-specific templates similar to Metaview?\n- Can iOS meeting capture/transcription work cleanly for VoIP or normal phone calls, and what disclosure mechanism is best?\n- Can Deepgram agree to opt all users out of training?\n- Should Granola’s legal language mention any customer-data-based personalization or experience improvement, or avoid it for now?",
+          "mode": "summary"
+        }
+      }
+    ],
+    "citedMeetingTitles": [
+      "Granola <> Deepgram",
+      "Deepgram + Granola Sync",
+      "Deepgram / Granola Sync",
+      "Granola + Deepgram | Sync",
+      "Granola team plan between Granola and Leo Oliveira"
+    ],
+    "durationMs": 24049
+  },
+  {
+    "queryId": "lat-02",
+    "category": "lateral",
+    "query": "What is the story of Granola's SOC 2 readiness work?",
+    "rewrittenQuery": "What is the story of Granola's SOC 2 readiness work?",
+    "retrievedSources": [
+      {
+        "meetingId": "564500f0-7ce8-4f67-8405-6b5751aae504",
+        "title": "[EXT] Granola <> Workstreet SDLC Sync",
+        "date": "2025-02-20",
+        "score": 0.5606702675103723,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Them: I'm sure you saw on the folder just a few off So hey, Jonathan. How's it going?\nMe: Good. Thanks. How are you?\nThem: Good. Good. Nice to nice to a face to the name there.\nMe: Yeah. Likewise. Yea",
+          "Me: Got it. Okay. And just in terms of, like, what kind of process with an auditor, like,\nThem: is exactly what you need to do. So\nMe: how much do we need to kinda get right ahead of time? Like, can w",
+          "Me: Yeah.\nThem: Just just didn't do it. But because SOC two is sample set based, if I was the one time you did that and three months and you didn't do it any other times, that's still gonna be okay.\nM"
+        ]
+      },
+      {
+        "meetingId": "d74878fa-1872-4c89-bbce-b4ecff38e7fe",
+        "title": "Granola team plan between Granola and Elmer Krauland",
+        "date": "2025-02-13",
+        "score": 0.5601747133943573,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Me: I said I don't know. It was database encryption level at AWS, what was the other question? I can grab an engineer after this. And, like, reply to you by end of day today.\nThem: It's just wondering",
+          "Me: Yes. We do.\nThem: Okay. Can you tell us a little bit about the history of granola?\nMe: Yeah, of course.\nThem: You know, how long has it been around?\nMe: Yeah. Of course.\nThem: You know, the\nMe: Ye"
+        ]
+      },
+      {
+        "meetingId": "5f6ce228-ead1-480e-9cc6-e75a3a2d76f0",
+        "title": "Granola <> Sam",
+        "date": "2025-03-31",
+        "score": 0.55,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Mhmm. Yep.\nThem: table stakes stuff that needs to be built. You already know the majority of what what I'm about to say, but it's going to be your authentication standards, multi factor authentica"
+        ]
+      },
+      {
+        "meetingId": "b32c1e2f-68d1-4832-9a08-a2eb2bdb6c41",
+        "title": "Sam (Granola) / Brian",
+        "date": "2024-12-17",
+        "score": 0.5127491760936509,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Them: It it probably has 3 buckets. Yep.\nMe: Secure, like, managers through our API gateway for generating data. Yeah.\nThem: So, Sam, I got a, some just basically up some of our, cybersecurity questio",
+          "Me: So is it not easier than the, than the ring question is? So I'm I'm much prefer this format.\nThem: I don't want this to feel like as a quiz, but You're like Jeopardy.\nMe: I should show up with som"
+        ]
+      },
+      {
+        "meetingId": "ddda29f8-17bb-4517-91ad-2f02ffea24c9",
+        "title": "15 Min Meeting between Shreman Shrestha and Johan Uhle",
+        "date": "2025-03-17",
+        "score": 0.4972813104094863,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Them: Yeah. I would love to spend half an hour.\nMe: each question. That's it.\nThem: Cool. What's your can you, like, remind me what your role is and how you you've you've only recently joined. Right?\n",
+          "Them: this this goes out of the transcription case into kind of the general\nMe: Yeah. I think we call it, like, post meeting\nThem: scheduling and productivity Well,\nMe: workflows. You know? Like, what"
+        ]
+      },
+      {
+        "meetingId": "0064e4df-0a27-4f59-b6b5-685a0d44afdd",
+        "title": "Granola <> Morning Brew",
+        "date": "2025-05-22",
+        "score": 0.38564895825271495,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Sure you have some questions, Don. Let's have you go through them one by one. You know, we're we're fans of Morning Brew. Love that we have you users there and just want you to feel comfortable th"
+        ]
+      },
+      {
+        "meetingId": "6f623e4c-4d97-4109-988c-f181822bfa8c",
+        "title": "Stefan Rasic and Shreman Shrestha",
+        "date": "2025-04-04",
+        "score": 0.38179784793822935,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Anything I can help on the privacy side of things?\nThem: Alright. Awesome. Cool. I think that pretty much clears it up. If somebody from, I'm guessing it's all written in a in a extensive document"
+        ]
+      },
+      {
+        "meetingId": "e8b8988f-4029-49ee-b3f0-2c8a2e51ffbe",
+        "title": "Granola <> Emergence Capital",
+        "date": "2025-03-06",
+        "score": 0.3611415717820891,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "So I work, you know, with Emergence, but also I work for Langtech as the CISO. And VCSO for our clients. So but really, Stephen is is sort of more on the day to day interaction with Emergence. And he'",
+          "Like, one, one, we don't join don't auto join meetings like a lot of the meeting bots out there, so you won't some the person using Granola has the kind of, like, beta button to say, I wanna use this "
+        ]
+      }
+    ],
+    "finalAnswer": "Granola’s SOC 2 readiness story looks like a fast shift from “startup security posture” to a formal, audit-driven compliance program, largely because enterprise customers started asking for it.\n\n### 1) Customer pressure made SOC 2 urgent\n\nBy late 2024 / early 2025, prospects and customers were explicitly saying Granola’s security needed to mature before broader rollout. In December, a customer security reviewer said Granola still felt “in infancy stages” and that their company normally wanted vendors to be SOC 2 certified; Sam replied that Granola had started working with Vanta/“Mansur” about six weeks earlier, had most technical infrastructure in place, and was still creating policies, with certification expected “in a couple of months” [Sam (Granola) / Brian, 2024-12-17].\n\nIn January, another enterprise customer liked the product but wanted SOC 2 timing written into the contract, including a possible termination right if SOC Type 1 was not achieved by a set date. Granola was asked to provide evidence of SOC 2 progress and expected timing, possibly a bridge letter or similar documentation [Granola team plan between Granola and Brandon Stewart, 2025-01-15].\n\n### 2) Granola chose to go straight for SOC 2 Type II\n\nRather than treating SOC 2 as a vague “working on it” effort, Granola moved toward a Type II audit. By mid-March, Shrey was telling customers that Granola had submitted for SOC 2 Type II audit, was entering an observation period until July, and expected certification around July or August [15 Min Meeting between Shreman Shrestha and Johan Uhle, 2025-03-17]. The same message was repeated in April and May: submitted in March, observation period through roughly mid-June/July, internally confident in July, externally saying August for buffer [Stefan Rasic and Shreman Shrestha, 2025-04-04]; [Granola <> Morning Brew, 2025-05-22].\n\nThis became a key sales/compliance talking point: Granola did **not** yet have SOC 2 Type II, but it had actually submitted for audit and was under observation, which Shrey framed as materially different from merely “working toward it” [Stefan Rasic and Shreman Shrestha, 2025-04-04].\n\n### 3) Vanta + Workstreet became the operating system for readiness\n\nGranola worked with Vanta and Workstreet to structure the program. In February, they focused on practical cloud/security hardening ahead of the audit: enabling AWS WAF on public-facing endpoints, briefly using AWS Audit Manager to baseline SOC 2 gaps, confirming audit scope, and considering incident-response/managed monitoring options [Introduction Granola - Specialist for Security Review, 2025-02-14].\n\nThe formal auditor meeting on March 13 set the observation period start date. The auditor clarified that Vanta tests, evidence, vulnerabilities, vendors, device checks, and change-management controls would be reviewed during the three-month period. They also flagged that AWS and GitHub should be treated as high/critical vendors, and that the team should monitor Vanta test SLAs and upload required documents by the end of the observation period [Auditor meeting, 2025-03-13].\n\n### 4) The hardest cultural issue was secure SDLC / code review\n\nA recurring theme was: how can Granola satisfy SOC 2 without destroying its engineering velocity? In the February Workstreet SDLC sync, Jonathan said he had joined recently and was trying to preserve Granola’s culture and speed while adapting to SOC 2 requirements. Workstreet explained that SOC 2 SDLC is about “checks and balances”: documenting changes, ensuring approvals or automated controls, and proving that some review happens before production [\\[EXT\\] Granola <> Workstreet SDLC Sync, 2025-02-20].\n\nBranch protection and mandatory peer review were attractive to auditors because they are easy to inspect, but Granola was exploring whether alternatives—automated tests, GitHub advanced security, secret scanning, code/vulnerability scanning, CI/CD testing, or post-merge review—could satisfy the control. Workstreet’s guidance was that automated scanning helps, but some kind of “actual personal review” might still be required to avoid a qualified report [\\[EXT\\] Granola <> Workstreet SDLC Sync, 2025-02-20]. The auditor meeting later left this as an open question: what evidence or controls would be sufficient to avoid mandatory manual code review before merge [Auditor meeting, 2025-03-13].\n\n### 5) The work broadened into policies, vendors, access reviews, devices, tabletop exercises, and evidence\n\nBy April, the readiness work was very operational. In a Workstreet check-in, Granola was scheduling a tabletop exercise, building the vendor inventory in Vanta, classifying high/critical vendors, manually reviewing access for critical systems, documenting background checks, uploading agreements, preparing HR/governance artifacts, addressing critical vulnerabilities, and setting up a process to track newly adopted software [Granola / Workstreet Check-In, 2025-04-02].\n\nThis was also when gaps in the public-facing trust center showed up. Johan, who had run SOC 2 before, told Shrey the trust center looked “very bare,” with only 42 controls and very few policies visible, suggesting there was still a lot to establish or expose [15 Min Meeting between Shreman Shrestha and Johan Uhle, 2025-03-17].\n\n### 6) Enterprise gaps remained adjacent to SOC 2: SSO, MFA, admin controls, retention, consent\n\nSOC 2 readiness overlapped with broader enterprise-readiness concerns. Customers repeatedly asked about MFA, SSO/Okta, SCIM, data retention, model training, encryption, and internal controls. Granola often had partial answers: Google Workspace login/OAuth, enterprise model-training opt-outs, internal MFA, admin controls in progress, but not full Okta/Office 365/SCIM support yet [Granola team plan between Granola and Elmer Krauland, 2025-02-13]; [Stefan Rasic and Shreman Shrestha, 2025-04-04]. Sam Taylor also described MFA, SSO/SAML, data residency, SOC 2, and retention as “table stakes” for more mature enterprise customers [Granola <> Sam, 2025-03-31].\n\nSo SOC 2 was necessary, but not the whole enterprise-security story.\n\n### 7) By June, Granola was in audit-prep cleanup mode\n\nBy early June, the work had become detailed evidence cleanup: onboarding/access scope for new joiners, policy acceptance, screenshots for removable media, pen-test remediation, network diagrams, IDS/GuardDuty, customer data deletion records, performance review samples, access matrices, operations security policy cleanup, and business continuity/disaster recovery RTO/RPO values [Granola / Workstreet Check-In, 2025-06-04].\n\nThat suggests the program had moved from “what do we need to build?” into “can we prove everything cleanly to the auditor?”\n\n### Bottom line\n\nGranola’s SOC 2 readiness arc was:\n\n1. **Enterprise customers started blocking or slowing adoption without stronger security evidence.**  \n2. **Granola adopted Vanta/Workstreet and moved quickly into a formal SOC 2 Type II path.**  \n3. **The audit observation period began March 13, 2025.**  \n4. **The biggest friction was adapting startup engineering practices—especially code review/change management—to SOC 2 evidence expectations.**  \n5. **By April–June, the work was mostly evidence, policy, vendor, access, device, tabletop, vulnerability, and business-continuity cleanup.**  \n6. **Externally, Granola was telling customers to expect SOC 2 Type II around July/August 2025, with July the internal target and August the safer public commitment.**\n\nSources:\n- [Sam (Granola) / Brian, 2024-12-17]\n- [Granola team plan between Granola and Brandon Stewart, 2025-01-15]\n- [Introduction Granola - Specialist for Security Review, 2025-02-14]\n- [\\[EXT\\] Granola <> Workstreet SDLC Sync, 2025-02-20]\n- [Auditor meeting, 2025-03-13]\n- [15 Min Meeting between Shreman Shrestha and Johan Uhle, 2025-03-17]\n- [Stefan Rasic and Shreman Shrestha, 2025-04-04]\n- [Granola / Workstreet Check-In, 2025-04-02]\n- [Granola / Workstreet Check-In, 2025-06-04]\n- [Granola <> Morning Brew, 2025-05-22]\n- [Granola team plan between Granola and Elmer Krauland, 2025-02-13]\n- [Granola <> Sam, 2025-03-31]",
+    "toolCalls": [
+      {
+        "name": "searchMeetingSummaries",
+        "args": {
+          "query": "Granola SOC 2 readiness Vanta Workstreet audit controls policies security compliance",
+          "k": 10
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "f097d371-80e1-4d49-9403-8eed7029d4e1",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "67fcf451-1a58-41da-a38d-a1be9f785f29",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "026faadb-1dac-48c1-af67-2eb408c4e5b8",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "337cd1af-4680-4f30-90af-cd67c9bbb12d",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "11b0377b-4861-4df5-b75e-dc9c33344a2e",
+          "mode": "summary"
+        }
+      }
+    ],
+    "toolResults": [
+      {
+        "toolName": "searchMeetingSummaries",
+        "args": {
+          "query": "Granola SOC 2 readiness Vanta Workstreet audit controls policies security compliance",
+          "k": 10
+        },
+        "result": [
+          {
+            "meetingId": "f097d371-80e1-4d49-9403-8eed7029d4e1",
+            "title": "Granola / Workstreet Check-In",
+            "date": "2025-04-02",
+            "participants": [
+              "Jonathan Kim",
+              "Clementine Markman",
+              "Daniel June"
+            ],
+            "summary": "The meeting focused on progress toward SOC 2 readiness, including tabletop exercises, vendor risk classification, and outstanding control evidence. They also discussed a separate question about ITAR compliance, and Jonathan asked for help clarifying several HR and governance documents needed for the audit."
+          },
+          {
+            "meetingId": "564500f0-7ce8-4f67-8405-6b5751aae504",
+            "title": "[EXT] Granola <> Workstreet SDLC Sync",
+            "date": "2025-02-20",
+            "participants": [
+              "Jonathan Kim",
+              "Jeremy Castellanos",
+              "Patrick Marshall"
+            ],
+            "summary": "The meeting focused on how Granola can satisfy SOC 2 secure SDLC expectations while preserving development velocity. The participants discussed code review alternatives, automated security testing, audit evidence, scope reduction, device requirements, and next steps for the pen test. The Vanta representative emphasized that auditors care about having documented checks and balances, not necessarily a specific manual review process."
+          },
+          {
+            "meetingId": "337cd1af-4680-4f30-90af-cd67c9bbb12d",
+            "title": "Introduction Granola - Specialist for Security Review",
+            "date": "2025-02-14",
+            "participants": [
+              "Nyal Sadiq",
+              "Vasily Zhovner",
+              "Deter, Daniel O.",
+              "Gomez, Manuel",
+              "Greenbury, Max",
+              "Meet",
+              "Pin+8224227184"
+            ],
+            "summary": "The meeting focused on practical AWS security steps for Granola ahead of a SOC 2 Type II audit. The main recommendations were to enable AWS WAF for public-facing endpoints, run AWS Audit Manager briefly to baseline compliance gaps, and review incident response options, with discussion of how these tools fit the company’s current architecture and risk profile."
+          },
+          {
+            "meetingId": "67fcf451-1a58-41da-a38d-a1be9f785f29",
+            "title": "Granola / Workstreet Check-In",
+            "date": "2025-06-04",
+            "participants": [
+              "Jonathan Kim",
+              "Clementine Markman",
+              "Daniel June"
+            ],
+            "summary": "The meeting focused on preparing for the SOC 2 audit and reviewing evidence and policy appendices that still need to be completed or adjusted. The participants also clarified onboarding/access handling for new joiners, discussed what evidence screenshots are acceptable, and set recovery time/recovery point objectives for several scenarios in the business continuity plan."
+          },
+          {
+            "meetingId": "11b0377b-4861-4df5-b75e-dc9c33344a2e",
+            "title": "Granola team plan between Granola and Brandon Stewart",
+            "date": "2025-01-15",
+            "participants": [
+              "Sam Stephenson",
+              "Jo Barrow",
+              "Brandon",
+              "Michael Edmonson"
+            ],
+            "summary": "The call focused on Granola’s enterprise/compliance requirements and the customer’s interest in rolling out Granola more broadly. Brandon explained that their team likes the product, but they need a commitment around SOC 2 timing and a contract clause allowing termination if SOC Type 1 is not achieved by a set date. The team also discussed how Granola handles data and model training, and the customer shared a broader use case of building an organization-wide searchable transcript library with permissions."
+          },
+          {
+            "meetingId": "026faadb-1dac-48c1-af67-2eb408c4e5b8",
+            "title": "Auditor meeting",
+            "date": "2025-03-13",
+            "participants": [
+              "Jonathan Kim",
+              "Mariah",
+              "Clementine Markman",
+              "Vas Zhovner"
+            ],
+            "summary": "The meeting covered SOC 2 audit expectations, including how Vanta tests, documents, vulnerabilities, vendors, and device checks will be reviewed during the three-month observation period. They also discussed the audit timeline, communication cadence, and a question about whether manual code review before merging is required for change management controls. The auditor confirmed the audit would start on March 13 and that follow-up on the code review question would be provided later."
+          },
+          {
+            "meetingId": "d09705ec-d398-4a2e-838e-125f738be3fd",
+            "title": "Granola <> Emergence Capital",
+            "date": "2025-03-06",
+            "participants": [
+              "Shreman Shrestha",
+              "Jo Barrow",
+              "Tracy Gribschaw",
+              "Proldan",
+              "Chris Clothier",
+              "Julie Bell",
+              "Megan H.",
+              "Stephen Bersch",
+              "Sam Stephenson"
+            ],
+            "summary": "Granola met with Emergence Capital and Langtech to address security and privacy concerns before enabling broader use of the product. The discussion focused on data handling, third-party training, internal access controls, SOC 2 and pen testing status, and enterprise account setup. By the end of the call, Emergence indicated they were ready to move forward with an enterprise account, subject to follow-up on remaining security documentation and implementation details."
+          },
+          {
+            "meetingId": "75c0dfcd-5197-4c2b-b6e6-bce0f0cc9bff",
+            "title": "Granola <> WorkOS",
+            "date": "2025-04-30",
+            "participants": [
+              "Shreman Shrestha",
+              "Adam Wolfman",
+              "Jeevika",
+              "Michael Grinich",
+              "Workos"
+            ],
+            "summary": "Granola discussed its current enterprise posture with WorkOS, focusing on why enterprise auth and related features have not been prioritized yet. Granola shared that the near-term focus is expanding device availability, launching Windows, improving collaboration, and completing SOC 2, while WorkOS explained that adding SSO can be very fast and emphasized that enterprise features often drive revenue quickly."
+          },
+          {
+            "meetingId": "7bb4a6b9-64e6-4dc7-8e1e-ebb4ed3ea918",
+            "title": "Granola team plan between Granola and Brandon Stewart",
+            "date": "2025-01-15",
+            "participants": [
+              "Jo Barrow",
+              "Sam Stephenson",
+              "Brandon",
+              "Michael Edmonson"
+            ],
+            "summary": "The meeting focused on Granola’s SOC 2 timeline, how it would be reflected in the contract, and whether a bridge letter or similar evidence could be provided during the trial period. The group also discussed how Granola handles model training and data anonymization, and Brandon/Michael described the team’s intended use case: an organization-wide searchable transcript library with permissions and team collaboration features."
+          },
+          {
+            "meetingId": "14b90379-7b76-4485-959d-ee61eccef744",
+            "title": "Granola <> Morning Brew",
+            "date": "2025-05-22",
+            "participants": [
+              "Ryan Francis",
+              "Emily Diamond",
+              "Shreman Shrestha",
+              "Bouza"
+            ],
+            "summary": "The meeting focused on Granola’s enterprise security, compliance, and admin controls for Morning Brew, especially SOC 2 Type II progress, model-training opt-outs, consent messaging, and Okta/SCIM support. The participants also discussed Granola’s storage and transcription practices, enterprise pricing, and how Granola compares with other workplace context tools like Notion and other future competitors."
+          }
+        ]
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "f097d371-80e1-4d49-9403-8eed7029d4e1",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "f097d371-80e1-4d49-9403-8eed7029d4e1",
+          "title": "Granola / Workstreet Check-In",
+          "date": "2025-04-02",
+          "participants": [
+            "Jonathan Kim",
+            "Clementine Markman",
+            "Daniel June"
+          ],
+          "content": "**Granola / Workstreet Check-In** — 2025-04-02\nParticipants: Jonathan Kim, Clementine Markman, Daniel June\n\nThe meeting focused on progress toward SOC 2 readiness, including tabletop exercises, vendor risk classification, and outstanding control evidence. They also discussed a separate question about ITAR compliance, and Jonathan asked for help clarifying several HR and governance documents needed for the audit.\n\nTopics: SOC 2 readiness, Tabletop exercises, Vendor risk assessment, HR policy evidence, Access reviews, Audit follow-up, ITAR question\n\nDecisions:\n- Tabletop exercise will be scheduled for Wednesday, April 9 from 10:00–11:00.\n- Only Jonathan and Clementine need to attend the tabletop exercise.\n- Vendor entries will be added in Vanta as the source of truth, with a bias toward including vendors rather than excluding them.\n- High or critical vendors will be assessed using SOC 2 reports or ISO certificates uploaded by the advisor.\n- Access reviews will be completed manually for the critical vendors, covering six systems/vendors.\n- The team will use existing service/customer agreements rather than creating a specific MSA if appropriate.\n\nAction items:\n- Advisor: Investigate the ITAR question and report back to Shrey/Jonathan.\n- Advisor: Prepare and send tabletop exercise scope, questions, and notes for the April 9 session.\n- Jonathan Kim: Confirm and/or provide the list of vendors to be included in Vanta, especially any additional vendors not yet listed.\n- Jonathan Kim: Move Kate off the personal laptop setup by getting her a work laptop before April 10 and update the device record in Vanta/Bantha.\n- Jonathan Kim: Address critical vulnerabilities before April 14.\n- Jonathan Kim: Document background checks for employees during the observation window using a simple spreadsheet/checklist.\n- Advisor: Send HR document templates, including org chart and performance evaluation templates, before the next meeting.\n- Jonathan Kim: Draft or complete the org chart and performance evaluation documentation as needed.\n- Advisor: Send a firewall review template.\n- Jonathan Kim: Check with Shrey for any additional customer/service agreements that should be uploaded.\n- Jonathan Kim: Keep the team updated on the code review/auditor discussion after the advisor's call with the auditor.\n- Jonathan Kim: Set up a Slack channel or intake process for tracking newly adopted software, then keep Vanta updated.\n\nOpen questions:\n- Does ITAR apply to the company or any of its customers/use cases?\n- Which additional vendors should be included in the vendor inventory beyond the ones already discussed?\n- Which agreement documents should be uploaded for customer/service terms, and are there multiple versions for different customer types?\n- Are there any other vendors or systems that should be included in the access review scope?\n- What is the exact status of the code review issue with the auditor?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "67fcf451-1a58-41da-a38d-a1be9f785f29",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "67fcf451-1a58-41da-a38d-a1be9f785f29",
+          "title": "Granola / Workstreet Check-In",
+          "date": "2025-06-04",
+          "participants": [
+            "Jonathan Kim",
+            "Clementine Markman",
+            "Daniel June"
+          ],
+          "content": "**Granola / Workstreet Check-In** — 2025-06-04\nParticipants: Jonathan Kim, Clementine Markman, Daniel June\n\nThe meeting focused on preparing for the SOC 2 audit and reviewing evidence and policy appendices that still need to be completed or adjusted. The participants also clarified onboarding/access handling for new joiners, discussed what evidence screenshots are acceptable, and set recovery time/recovery point objectives for several scenarios in the business continuity plan.\n\nTopics: SOC 2 audit prep, New joiner access and policies, Evidence collection, Performance reviews, Business continuity and disaster recovery, Policy appendices, RTO/RPO definitions\n\nDecisions:\n- Michael will be kept in scope for policy acceptance if he has system access, even though he does not start effective work until September.\n- Jack will have no access until his start date of 2025-06-23; his account will be deactivated/mothballed until then.\n- For the customer data deletion record, a ticket screenshot with request/response and dates is acceptable; personal details can be partially redacted as long as the ticket context remains visible.\n- The team will use role-based entries for the access matrix rather than listing individuals, and tools should be grouped by function where practical.\n- Some business continuity scenarios from the template will be removed or simplified, while keeping a workable set for the audit.\n- Agreed RTO/RPO targets: corporate office 3 days; Google Cloud/Gmail 1 hour; GitHub 1 hour RPO and about 1 day RTO; subcontractor/third-party networks 3 days; office printers 3 days; wireless access points 3 days.\n\nAction items:\n- Daniel June: Tell Michael to complete the policy training and sign the policies if he has system access.\n- Daniel June: Deactivate Jack's access until 2025-06-23 and ensure his email/access settings reflect that he is out of scope until then.\n- Jonathan Kim: Prepare screenshots/evidence for removable media, pen test remediation, network diagram/network segregation, GuardDuty/IDS, and customer data deletion record.\n- Jonathan Kim: Schedule and complete the Mac and iOS retests and confirm the web app retest status.\n- Clementine Markman: Upload three performance evaluations (or at least two sample reviews) next Tuesday or Wednesday.\n- Jonathan Kim: Review and update the access matrix to group access by role/function and keep tools grouped at a high level.\n- Jonathan Kim: Re-read the operations security policy and remove or update any requirements that do not match current practice, including remote session timeout language.\n- Jonathan Kim: Revise the business continuity annex to remove or simplify unrealistic scenarios and align examples with current systems (e.g. AWS/GitHub/Gmail).\n- Jonathan Kim: Add or confirm RTO/RPO values in the disaster recovery plan annex.\n\nOpen questions:\n- Whether Michael should be fully in scope for all policies now that he has access to systems, given that he is not yet effectively working.\n- Whether Jack should be treated as active but mothballed, on leave, or fully deactivated until 2025-06-23.\n- How much redaction is appropriate for the customer deletion evidence beyond the ticket subject, dates, and tracking context.\n- Whether any additional performance review samples will be needed if the auditor asks for more evidence.\n- Which business continuity scenarios should ultimately remain in the final annex after simplifying the template.",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "026faadb-1dac-48c1-af67-2eb408c4e5b8",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "026faadb-1dac-48c1-af67-2eb408c4e5b8",
+          "title": "Auditor meeting",
+          "date": "2025-03-13",
+          "participants": [
+            "Jonathan Kim",
+            "Mariah",
+            "Clementine Markman",
+            "Vas Zhovner"
+          ],
+          "content": "**Auditor meeting** — 2025-03-13\nParticipants: Jonathan Kim, Mariah, Clementine Markman, Vas Zhovner\n\nThe meeting covered SOC 2 audit expectations, including how Vanta tests, documents, vulnerabilities, vendors, and device checks will be reviewed during the three-month observation period. They also discussed the audit timeline, communication cadence, and a question about whether manual code review before merging is required for change management controls. The auditor confirmed the audit would start on March 13 and that follow-up on the code review question would be provided later.\n\nTopics: SOC 2 audit process, Vanta tests and SLAs, Document evidence requirements, Vulnerability scanning, Vendor management, Device security checks, Change management controls\n\nDecisions:\n- The observation period will start on March 13.\n- The team may set SLA dates for tests based on what is attainable for them.\n- Vendors should be scored, with AWS and GitHub marked as high or critical.\n- The auditor will follow up on the manual code review question after checking with the audit team.\n\nAction items:\n- Jonathan Kim: Review and, if needed, adjust Vanta automated test SLAs and monitor overdue tests during the observation period.\n- Clementine Markman: Ensure required documents are uploaded by the last day of the observation period and provide missing evidence if auditors request it after the period ends.\n- Vas Zhovner: Verify AWS vulnerability data is properly integrated into Vanta or capture a screenshot showing cloud vulnerability scanning if integration is not working.\n- Mariah: Follow up on the manual code review requirement for change management and share the auditor team's guidance.\n\nOpen questions:\n- What evidence or controls are sufficient to support removing the requirement for manual code reviews before merging?\n- Is AWS vulnerability data being pulled correctly into Vanta after the extra integration step?\n- Which specific vendor owners should be assigned in Vanta, if any?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "337cd1af-4680-4f30-90af-cd67c9bbb12d",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "337cd1af-4680-4f30-90af-cd67c9bbb12d",
+          "title": "Introduction Granola - Specialist for Security Review",
+          "date": "2025-02-14",
+          "participants": [
+            "Nyal Sadiq",
+            "Vasily Zhovner",
+            "Deter, Daniel O.",
+            "Gomez, Manuel",
+            "Greenbury, Max",
+            "Meet",
+            "Pin+8224227184"
+          ],
+          "content": "**Introduction Granola - Specialist for Security Review** — 2025-02-14\nParticipants: Nyal Sadiq, Vasily Zhovner, Deter, Daniel O., Gomez, Manuel, Greenbury, Max, Meet, Pin+8224227184\n\nThe meeting focused on practical AWS security steps for Granola ahead of a SOC 2 Type II audit. The main recommendations were to enable AWS WAF for public-facing endpoints, run AWS Audit Manager briefly to baseline compliance gaps, and review incident response options, with discussion of how these tools fit the company’s current architecture and risk profile.\n\nTopics: SOC 2, AWS WAF, AWS Audit Manager, Incident response, Penetration testing, Security KPIs, Cloud security\n\nDecisions:\n- Use AWS Audit Manager briefly to generate a SOC 2 baseline and then turn it off.\n- Implement AWS WAF on public-facing layer 7 entry points such as API Gateway, CloudFront, or ALB.\n- Start with AWS managed rules in WAF, with allow/block list ordering as needed.\n- Focus the current SOC 2 scope on the security family only.\n\nAction items:\n- Granola: Enable AWS WAF for the public-facing application entry points and begin monitoring blocked traffic.\n- Granola: Run AWS Audit Manager for a day to identify SOC 2 compliance gaps, then shut it off.\n- Granola: Review the cost and suitability of AWS WAF using the AWS pricing calculator.\n- Granola: Confirm the SOC 2 assessment scope and the auditor’s security assessment plan through Vanta/auditor communication.\n- Granola: Evaluate AWS incident response/managed monitoring service as a possible addition if no SOC is in place.\n\nOpen questions:\n- Whether Granola should adopt AWS incident response/managed monitoring now or later.\n- Which additional security families, if any, will be included in the SOC 2 scope beyond security.\n- Whether any internal third-party IPs or services need WAF allow-list exceptions after rollout.",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "11b0377b-4861-4df5-b75e-dc9c33344a2e",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "11b0377b-4861-4df5-b75e-dc9c33344a2e",
+          "title": "Granola team plan between Granola and Brandon Stewart",
+          "date": "2025-01-15",
+          "participants": [
+            "Sam Stephenson",
+            "Jo Barrow",
+            "Brandon",
+            "Michael Edmonson"
+          ],
+          "content": "**Granola team plan between Granola and Brandon Stewart** — 2025-01-15\nParticipants: Sam Stephenson, Jo Barrow, Brandon, Michael Edmonson\n\nThe call focused on Granola’s enterprise/compliance requirements and the customer’s interest in rolling out Granola more broadly. Brandon explained that their team likes the product, but they need a commitment around SOC 2 timing and a contract clause allowing termination if SOC Type 1 is not achieved by a set date. The team also discussed how Granola handles data and model training, and the customer shared a broader use case of building an organization-wide searchable transcript library with permissions.\n\nTopics: SOC 2 compliance, Enterprise contracting, Data/model training, Product rollout, Team use cases, Permissions/access control\n\nAction items:\n- Granola: Send information on minimum seat commitment / minimum pricing needed for enterprise contract negotiation.\n- Granola: Provide a letter or other evidence showing SOC 2 progress and expected timing, including SOC Type 1 timeline.\n- Customer team: Review Granola’s enterprise/compliance terms internally and confirm what contract language or termination clause they need.\n- Customer team: Consider expanding the trial/demo to more users and verify whether they can continue before the trial period ends.\n\nOpen questions:\n- What minimum seat commitment or pricing threshold is required for the enterprise contract?\n- What is Granola’s exact timeline for SOC Type 1 and SOC Type 2 readiness?\n- What contractual termination clause wording will satisfy the customer’s compliance requirements?\n- Can Granola provide a bridge letter or similar auditor documentation before the trial ends?\n- How will Granola handle model training / anonymized data in the enterprise offering?",
+          "mode": "summary"
+        }
+      }
+    ],
+    "citedMeetingTitles": [
+      "Sam (Granola) / Brian",
+      "Granola team plan between Granola and Brandon Stewart",
+      "15 Min Meeting between Shreman Shrestha and Johan Uhle",
+      "Stefan Rasic and Shreman Shrestha",
+      "Granola <> Morning Brew",
+      "Introduction Granola - Specialist for Security Review",
+      "Auditor meeting",
+      "\\[EXT\\",
+      "Granola / Workstreet Check-In",
+      "Granola team plan between Granola and Elmer Krauland",
+      "Granola <> Sam"
+    ],
+    "durationMs": 36627
+  },
+  {
+    "queryId": "open-01",
+    "category": "open-ended",
+    "query": "What recurring tensions or disagreements come up across the team's standups and engineering meetings?",
+    "rewrittenQuery": "What recurring tensions or disagreements come up across the team's standups and engineering meetings?",
+    "retrievedSources": [
+      {
+        "meetingId": "ee23c8f7-dd17-46f5-b255-a1809f4304e9",
+        "title": "DLBIA: OKRs and process",
+        "date": "2025-06-05",
+        "score": 0.55,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Speaker C: Sorry, it's not my teammate.\nSpeaker A: No, no. Yeah. Okay. So the main idea here is we're moving away from daily stand ups with the whole company standing around at 11:45. So I think they'",
+          "Speaker B: I have a question on how does release planning fit into this? Like if you this week you want to do a release obviously like Vicky and Sam are often very much involved. Sometimes we might ha",
+          "Speaker B: That said, we're still bringing folders, chat with all meetings, pictures to iOS, so two months from now, iOS might look very different compared to Windows, where it's actually extending to"
+        ]
+      },
+      {
+        "meetingId": "45f90724-6d5d-4166-9df4-e2f76a9e3ba9",
+        "title": "DLBIA: OKRs and process",
+        "date": "2025-06-05",
+        "score": 0.4979637383164677,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Me: Rep one of in points. Updating our completely harmful And, like, the idea is, like, the draft is, like, just some people take those and go work with them. So there's more this is a forum for us to",
+          "Speaker C: We've been kicked out of the platform team. Should it be Workspaces team?\nSpeaker A: Is that a team? Workspaces. Nice.\nSpeaker C: I like it. I'm just using what we call it in the production",
+          "Speaker B: That said, like, we're still, like, bringing with, like, folders, chat with all meetings, like, pictures to iOS. So, like, two months from now, iOS might look very different compared to Win"
+        ]
+      },
+      {
+        "meetingId": "811d8f1b-1e69-40a5-883a-7414f4b97261",
+        "title": "Shre / Chris (a16z)",
+        "date": "2025-05-09",
+        "score": 0.3685708891235743,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: I've asked engineers this. We can do it. We can technically do it. Like, I don't know if this is gonna be on the roadmap, but we can technically do it.\nThem: Yeah.\nMe: Based off, like, calendar ev"
+        ]
+      },
+      {
+        "meetingId": "ec99a039-20b1-4de0-af9d-754df0533008",
+        "title": "🍪 Eng Circle",
+        "date": "2025-02-10",
+        "score": 0.3583874622203732,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Meetings were doing in circle. So who drawing the troops for? I'm I'm okay. I I deleted stuff. I guess Yeah. But it's been in one of those. We have a couple of people who haven't, so maybe we can "
+        ]
+      },
+      {
+        "meetingId": "ffa94d18-c513-43d2-bebf-3486ad1f7eff",
+        "title": "Dynamic : Granola // Weekly GTM",
+        "date": "2025-04-07",
+        "score": 0.35358281512415807,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Me: you know, it's have minimal enterprise functionality right now. Right? Like, enterprise, quote unquote, product functionality.\nThem: The the enthusiasm isn't good. It's that\nMe: And, you know,\nThe",
+          "Me: Yeah.\nThem: But, yeah, that's what I was making at the other day. It's like, there's part of it where sales rev or yeah. Jesus Christ. Engineering never gets to see the revenue side, so you're cre",
+          "Me: Got it. Yeah. No. I agree with that. I mean, that's, I think disagreements or any kind of,\nThem: is what we're gonna go do for you.\nMe: like, whatever, like, internal stuff is internal. I think it"
+        ]
+      },
+      {
+        "meetingId": "e1c2abd1-10db-4af2-a2c8-1f18285e0d30",
+        "title": "Granola User Interviews between Chris Pedregal and Bailey Anderson",
+        "date": "2025-04-09",
+        "score": 0.3512018430513568,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Me: Yeah.\nThem: all the chaos of other things that pop up.\nMe: Yeah. Yeah. Cool. Okay.\nThem: From, like, a day to day design standpoint?\nMe: Cool. So one on one's using for a lot. What what other kind",
+          "Them: First before I, like, left the page.\nMe: Come on come on like this. Cool. Alright. Super helpful. I think we're coming up on time. How does this how does this feel, the stuff we're showing you? "
+        ]
+      },
+      {
+        "meetingId": "4dbfc162-7026-420e-8ec9-d0623f3afb7a",
+        "title": "Granola <> Sam",
+        "date": "2025-04-07",
+        "score": 0.3474690564773264,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Me: so we're changing the paywall\nThem: those that will hit the paywall, those that won't,\nMe: We we could switch it back, but, basically, the latest thinking on Paywall was, like,\nThem: and their sen",
+          "Me: Rest of the day, team lunch. Chris Vipcheck.\nThem: just maintaining that that's what we're looking for, assuming that that's true.\nMe: For forty five minutes.\nThem: For you.\nMe: I'm not sure about"
+        ]
+      }
+    ],
+    "finalAnswer": "Across the standups and engineering/process meetings, the recurring tensions look less like interpersonal conflict and more like tradeoffs the team keeps re-litigating:\n\n1. **Scaling the operating cadence without losing shared context**\n   - The team is outgrowing whole-company daily standups: they “take a long time” and “won’t scale,” so the proposed shift is sub-team standups plus Monday/Friday all-team touchpoints [DLBIA: OKRs and process, 2025-06-05].\n   - The tension is that smaller standups improve focus, but create ambiguity for people who sit across functions — e.g. legal, enterprise, platform, release planning — about which standups they should attend and how launch coordination happens [DLBIA: OKRs and process, 2025-06-05].\n   - This shows up again in standups as open questions around how the new OKR process, recurring meetings, and Linear usage should fit together [Standup, 2025-06-05].\n\n2. **Enterprise/customer revenue pressure vs. product/engineering focus**\n   - Enterprise needs keep surfacing: consent/admin controls, transcript deletion, SSO/Okta/on-prem-style asks, security reviews, and customer/deal blockers [Standup + Ka-ching Weekly, 2025-05-21]; [Standup, 2025-06-04].\n   - The disagreement is whether to prioritize enterprise-only functionality when it may not benefit the broader Granola user base. In one GTM discussion, this is described as “not easy to prioritize” because enterprise-specific features have to be weighed against everything else, and there is no separate enterprise engineering team [Dynamic : Granola // Weekly GTM, 2025-04-07].\n   - Sales/GTM wants clearer ways to show engineering the revenue impact of missing features; the counterpressure is avoiding a roadmap driven by one-off enterprise asks [Dynamic : Granola // Weekly GTM, 2025-04-07].\n\n3. **Launch speed vs. quality/reliability**\n   - Windows launch readiness repeatedly comes up with blockers: login errors, antivirus false positives, transcription issues, email input bugs, and whether launch should slip if transcription errors remain significant [Standup, 2025-06-04]; [Standup, 2025-06-05].\n   - The team is also balancing launches for iOS, folders/files, recurring meetings, syncing, and enterprise features — creating recurring coordination questions about what is truly “launch-ready” and who needs to be involved [Standup, 2025-06-04]; [DLBIA: OKRs and process, 2025-06-05].\n\n4. **Engineering velocity vs. infrastructure/process drag**\n   - In Eng Circle, engineers explicitly raise “complaints” / pain points like Terraform applies taking forever, slow dev iteration for Lambda-heavy changes, and inconsistent local/dev workflows [🍪 Eng Circle, 2025-02-10].\n   - The team wants low-cost fixes, but there’s an underlying tension between continuing to ship product work and investing time in dev infra, runbooks, and workflow improvements [🍪 Eng Circle, 2025-02-10].\n\n5. **Growing the team vs. keeping onboarding, ownership, and on-call sane**\n   - The engineering team had nearly doubled since December, prompting concern about onboarding quality, architecture walkthroughs, and how new engineers learn infra, Electron, backend, analytics, and on-call basics [🍪 Eng Circle, 2025-02-10].\n   - On-call is another tension: the team wants broader rotation coverage, but not to leave first-time on-call engineers without enough context; the proposed compromise is escalation/pair-debugging rather than expecting every on-call person to fix everything alone [🍪 Eng Circle, 2025-02-10].\n\n6. **Clear ownership vs. people being spread across too many things**\n   - The OKR/process meeting introduces DRIs and subteams, but also acknowledges that people are on multiple teams and that the boundaries are not “hard fast rules” [DLBIA: OKRs and process, 2025-06-05].\n   - There’s concern that team owners could feel “thrown to the wolves,” leading to a request for founders/leads to spend time helping teams define scope and priorities [DLBIA: OKRs and process, 2025-06-05].\n   - Hiring is repeatedly framed as a bottleneck: if they don’t build a stronger hiring machine, they’ll be in trouble later [DLBIA: OKRs and process, 2025-06-05].\n\n7. **Reacting to competitors vs. staying strategically focused**\n   - In the June 4 standup, the team discusses competitor launches and explicitly decides not to make a reactive Anthropic partnership announcement, instead focusing on building and launching stronger product features [Standup, 2025-06-04].\n   - That reflects a recurring product-strategy tension: whether to respond quickly to market noise or stay disciplined around the product’s own roadmap.\n\n**Bottom line:** the repeated disagreements are mainly about prioritization under growth: how to split into subteams without losing coordination, how much enterprise/customer pressure should shape the roadmap, when launches are ready enough, and how much engineering time to spend on infrastructure, onboarding, and process versus shipping.\n\nSources:\n- DLBIA: OKRs and process, 2025-06-05\n- Standup + Ka-ching Weekly, 2025-05-21\n- Standup, 2025-06-04\n- Standup, 2025-06-05\n- 🍪 Eng Circle, 2025-02-10\n- Dynamic : Granola // Weekly GTM, 2025-04-07",
+    "toolCalls": [
+      {
+        "name": "searchMeetingSummaries",
+        "args": {
+          "query": "standup engineering meeting recurring tensions disagreements blockers prioritization product process scaling onboarding enterprise features technical debt",
+          "k": 10
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "a3858475-36cc-4e8c-8ba1-9c57408861e4",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "db2bf347-e1b1-452a-9b4d-96a506772cda",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "9e0d8d10-1315-4281-8199-46a8077741a5",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "getMeetingContext",
+        "args": {
+          "meetingId": "ec99a039-20b1-4de0-af9d-754df0533008",
+          "mode": "summary"
+        }
+      },
+      {
+        "name": "searchMeetingSummaries",
+        "args": {
+          "query": "Eng Circle engineering pain points onboarding technical debt dev infra complaints scaling team disagreements",
+          "k": 10
+        }
+      }
+    ],
+    "toolResults": [
+      {
+        "toolName": "searchMeetingSummaries",
+        "args": {
+          "query": "standup engineering meeting recurring tensions disagreements blockers prioritization product process scaling onboarding enterprise features technical debt",
+          "k": 10
+        },
+        "result": [
+          {
+            "meetingId": "a3858475-36cc-4e8c-8ba1-9c57408861e4",
+            "title": "Standup + Ka-ching Weekly",
+            "date": "2025-05-21",
+            "participants": [
+              "Tom Humphrey",
+              "Team",
+              "Honey Bot",
+              "Sam Tucker",
+              "Ryan Francis"
+            ],
+            "summary": "The meeting covered a broad standup across product, engineering, sales, partnerships, and operations. Key themes included beta rollout updates for multi-language support, enterprise feature pressure around consent/admin controls, customer and deal updates, and logistical prep for interviews, events, and travel."
+          },
+          {
+            "meetingId": "db2bf347-e1b1-452a-9b4d-96a506772cda",
+            "title": "Standup",
+            "date": "2025-06-04",
+            "participants": [
+              "Jonathan Mendoza",
+              "Chris Pedregal",
+              "Team",
+              "Honey Bot",
+              "Sam Tucker",
+              "Ryan Francis"
+            ],
+            "summary": "The standup focused on team updates across product, engineering, hiring, security, and launch readiness. A major theme was planning for upcoming OKRs and process changes as the team grows, alongside preparing Windows, folders/files, iOS, and enterprise features for release. The group also discussed competition in meeting tools and emphasized doubling down on product strengths rather than reacting to launches."
+          },
+          {
+            "meetingId": "a89b75c3-c0a8-4f80-8e36-82619c2b56e9",
+            "title": "Standup",
+            "date": "2025-06-04",
+            "participants": [
+              "Honey Bot",
+              "Chris Pedregal",
+              "team",
+              "Sam Tucker",
+              "Ryan Francis"
+            ],
+            "summary": "The team discussed onboarding Philip for a week, ongoing hiring, and several product and engineering tasks in progress. A major theme was revisiting planning/OKRs and thinking about the next chapter for the product, including how to unlock more value from existing meeting context and how to launch new features. There was also discussion of security, compliance, Windows launch issues, and customer-facing product work across web, Electron, iOS, and syncing."
+          },
+          {
+            "meetingId": "c3956592-a8d0-427f-b3c4-59132634818b",
+            "title": "Standup",
+            "date": "2025-02-07",
+            "participants": [
+              "Vas Zhovner"
+            ],
+            "summary": "The team discussed a mix of product, engineering, hiring, and operations updates. Main themes included API gateway rollout, prompt/context variable work, UI bug fixes, Notion integration, compliance/legal tasks, hiring outreach, and planning for an upcoming office event and CSB announcement."
+          },
+          {
+            "meetingId": "24538897-e77b-46a1-b0d6-afd996e80ba6",
+            "title": "Standup",
+            "date": "2025-01-24",
+            "participants": [
+              "Tikhon Belousko"
+            ],
+            "summary": "The standup covered progress across sales, onboarding, product design, and bug triage. Team members discussed recent customer calls and feedback, onboarding shared-list teams, work on chat/list UI and iOS drawer design, and several release blockers or follow-ups related to macOS performance, Windows support, and security review questionnaires."
+          },
+          {
+            "meetingId": "3141e22b-aa2e-4470-b109-cca12e01d3c0",
+            "title": "Standup",
+            "date": "2025-04-11",
+            "participants": [
+              "Sam Stephenson",
+              "team",
+              "Honey Bot"
+            ],
+            "summary": "The team shared standup updates across product, engineering, recruiting, and sales. Key themes were progress on lists and meeting transcription work, ongoing enterprise/security readiness, and a sales pipeline update showing some larger deals moving forward while inbound demand appears to be dropping. There was also discussion of an upcoming happy hour and engineering search activity."
+          },
+          {
+            "meetingId": "1fffaec7-830d-4793-a804-6e03a1981729",
+            "title": "Standup",
+            "date": "2025-05-29",
+            "participants": [
+              "Tom Humphrey",
+              "Chris Pedregal",
+              "Team",
+              "Honey Bot",
+              "Sam Tucker",
+              "Ryan Francis"
+            ],
+            "summary": "The team gave standup updates across product, engineering, hiring, and operations. Key work included shipping the storage reduction change to App Store review, discussing conference risk red-teaming, continuing hiring efforts, and handling Windows, security, and transcription-related fixes. There was also discussion of a potential enterprise deployment with Reliance Group, pricing strategy, and using recent podcast mentions to promote Granola and local-first notes."
+          },
+          {
+            "meetingId": "047f0ab9-a9b0-4ed1-8b9d-6836fc0ab9ee",
+            "title": "Standup",
+            "date": "2025-04-09",
+            "participants": [
+              "Nyal Sadiq",
+              "Chris Pedregal",
+              "team",
+              "Honey Bot"
+            ],
+            "summary": "The meeting covered daily standup updates across product, engineering, operations, and hiring. Main themes included fixing a Notion integration issue, continuing work on list-related features and permissions, SOC 2/security tasks, and plans for upcoming events and recruiting activities. There was also discussion of user growth from a conference and a possible CX hire."
+          },
+          {
+            "meetingId": "9e0d8d10-1315-4281-8199-46a8077741a5",
+            "title": "Standup",
+            "date": "2025-06-05",
+            "participants": [
+              "Jonathan Mendoza",
+              "Chris Pedregal",
+              "Team",
+              "Honey Bot",
+              "Sam Tucker",
+              "Ryan Francis"
+            ],
+            "summary": "The team discussed updates across several priorities, with Windows launch and transcription issues taking center stage. They also touched on OKR/planning changes, recruiting, product launches, and various engineering/debugging tasks. There was also discussion of company buzz, competitor launches, and internal coordination for upcoming meetings and handoffs."
+          },
+          {
+            "meetingId": "f3dbb5a3-4393-46a3-a37f-6a2fee06ca77",
+            "title": "Standup",
+            "date": "2025-02-25",
+            "participants": [
+              "Jonathan Mendoza",
+              "Chris Pedregal",
+              "Team",
+              "Devran"
+            ],
+            "summary": "The team discussed individual work updates across product, engineering, and operations. Main themes included transcription and notes refactoring, onboarding and sharing workflows, beta/test-flight follow-up, inbox cleanup, and several bug fixes and reliability improvements. There were also mentions of upcoming announcements, sales emails, and security/compliance tasks."
+          }
+        ]
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "a3858475-36cc-4e8c-8ba1-9c57408861e4",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "a3858475-36cc-4e8c-8ba1-9c57408861e4",
+          "title": "Standup + Ka-ching Weekly",
+          "date": "2025-05-21",
+          "participants": [
+            "Tom Humphrey",
+            "Team",
+            "Honey Bot",
+            "Sam Tucker",
+            "Ryan Francis"
+          ],
+          "content": "**Standup + Ka-ching Weekly** — 2025-05-21\nParticipants: Tom Humphrey, Team, Honey Bot, Sam Tucker, Ryan Francis\n\nThe meeting covered a broad standup across product, engineering, sales, partnerships, and operations. Key themes included beta rollout updates for multi-language support, enterprise feature pressure around consent/admin controls, customer and deal updates, and logistical prep for interviews, events, and travel.\n\nTopics: multi-language beta, enterprise controls, sales pipeline, customer support issues, event logistics, partnerships, growth experiments\n\nAction items:\n- Team: Turn on multi-language for additional testers and push a beta release later today.\n- Team: Finish rotating keys, passwords, and secrets, including moving SQL client users to a new support user for database access.\n- Team: Monitor and respond to support tickets related to documents that were auto-deleted; restore affected documents per ticket where possible.\n- Team: Investigate iOS/Mac sync issues and the bug where transcripts are sometimes not sent to chat.\n- Team: Support the candidate onsite visit at 12:30 and help with check-in for Mike Budak's talk at 6pm.\n- Team: Continue enterprise feature work, especially admin-enforceable consent controls and set controls.\n- Team: Review how Quill handles consent-related controls for inspiration.\n- Team: Prepare for the June 11 Founders Forum summit, including sharing notes via a Granola folder and handling attendee email invitations.\n- Team: Continue the Twitter/LinkedIn growth experiment by summarizing podcast/video content with the interns.\n\nOpen questions:\n- How should the consent messaging / admin-enforceable control be implemented to satisfy enterprise customers?\n- How can the iOS-to-Mac sync issue be fixed?\n- What is the best way to handle the launch timing and outstanding agreement with Petegraph?\n- Which candidates from the onsite visit should be moved forward, especially the Raycast Hackathon winner?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "db2bf347-e1b1-452a-9b4d-96a506772cda",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "db2bf347-e1b1-452a-9b4d-96a506772cda",
+          "title": "Standup",
+          "date": "2025-06-04",
+          "participants": [
+            "Jonathan Mendoza",
+            "Chris Pedregal",
+            "Team",
+            "Honey Bot",
+            "Sam Tucker",
+            "Ryan Francis"
+          ],
+          "content": "**Standup** — 2025-06-04\nParticipants: Jonathan Mendoza, Chris Pedregal, Team, Honey Bot, Sam Tucker, Ryan Francis\n\nThe standup focused on team updates across product, engineering, hiring, security, and launch readiness. A major theme was planning for upcoming OKRs and process changes as the team grows, alongside preparing Windows, folders/files, iOS, and enterprise features for release. The group also discussed competition in meeting tools and emphasized doubling down on product strengths rather than reacting to launches.\n\nTopics: OKRs, planning process, Windows launch, folders/files, security follow-up, hiring, iOS release, competition, enterprise transcription deletion\n\nDecisions:\n- Proceed with a 2-month OKR cycle, with finalized goals due by Monday.\n- Do not make a reactive Anthropic partnership announcement; focus on building and launching a stronger product feature instead.\n- Reject the project engineering candidate discussed in the interview review.\n\nAction items:\n- Jonathan Mendoza: Finalize OKRs with Chris and others and gather feedback from the team.\n- Chris Pedregal: Continue revisiting planning and sprint processes and gather input on team structure/process changes.\n- Team: Review the new syncing design and provide feedback.\n- Team: Keep adding relevant items to the Granola team folder to keep it up to date.\n- Product/engineering: Align on the UI copy for the auto-deleting transcript feature.\n- Windows team: Resolve reported issues, antivirus false positives, and email input bugs before further rollout.\n- Vicki and team: Continue work on help center architecture and prepare to test access to Plain’s help center.\n- Hiring team: Document recent hiring process learnings and refine interview tasks/processes for future candidates.\n\nOpen questions:\n- What exact work Philip will take on during his week with the team?\n- What remains necessary to launch Windows, beyond current bug fixes and QA?\n- How should the team structure future help-center/support documentation and internal help workflows?\n- What future features or product direction should unlock new user value beyond the current meeting product?\n- What is the best interview task design so candidates can better demonstrate their strengths?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "9e0d8d10-1315-4281-8199-46a8077741a5",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "9e0d8d10-1315-4281-8199-46a8077741a5",
+          "title": "Standup",
+          "date": "2025-06-05",
+          "participants": [
+            "Jonathan Mendoza",
+            "Chris Pedregal",
+            "Team",
+            "Honey Bot",
+            "Sam Tucker",
+            "Ryan Francis"
+          ],
+          "content": "**Standup** — 2025-06-05\nParticipants: Jonathan Mendoza, Chris Pedregal, Team, Honey Bot, Sam Tucker, Ryan Francis\n\nThe team discussed updates across several priorities, with Windows launch and transcription issues taking center stage. They also touched on OKR/planning changes, recruiting, product launches, and various engineering/debugging tasks. There was also discussion of company buzz, competitor launches, and internal coordination for upcoming meetings and handoffs.\n\nTopics: Windows launch, Transcription bugs, OKR and meeting cadence, Recruiting, Product launch messaging, File upload security, Linear usage, Demo/prototype work\n\nAction items:\n- Michael: Add Michael at granola to the OKR event invite.\n- Windows team: Investigate login error users, improve messaging, and continue debugging.\n- Jim: Provide a more concrete Windows launch timing update in the afternoon catch-up.\n- Team: Prepare a tweet or launch message for the upcoming launch.\n- Engineering: Review and address transcription issues, distinguishing whether they are assembly, Windows, or other causes.\n- Platform team: Conduct a quick security review of the file upload flow.\n- Sam: Sync with the team on recurring meetings and how/when they will launch for everyone.\n- Product/engineering: Continue work on the syncing engine demo with Niall over the next two days.\n- Team: Discuss Linear usage and how it fits with the new OKR process.\n\nOpen questions:\n- What is the final Windows launch date, given possible transcription blockers?\n- Are the transcription issues caused by assembly, Windows, both, or neither?\n- What should the launch tweet/message say?\n- How will the new OKR process and recurring meetings be structured?\n- Should the Windows launch be delayed if transcription errors remain significant?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "getMeetingContext",
+        "args": {
+          "meetingId": "ec99a039-20b1-4de0-af9d-754df0533008",
+          "mode": "summary"
+        },
+        "result": {
+          "meetingId": "ec99a039-20b1-4de0-af9d-754df0533008",
+          "title": "🍪 Eng Circle",
+          "date": "2025-02-10",
+          "participants": [
+            "Vas Zhovner",
+            "Nyal Sadiq",
+            "Tikhon Belousko",
+            "Jonathan Mendoza",
+            "Jim Fisher",
+            "Jonathan Kim",
+            "Robert Shin",
+            "Tph"
+          ],
+          "content": "**🍪 Eng Circle** — 2025-02-10\nParticipants: Vas Zhovner, Nyal Sadiq, Tikhon Belousko, Jonathan Mendoza, Jim Fisher, Jonathan Kim, Robert Shin, Tph\n\nThe meeting focused on engineering onboarding and on-call processes for the growing team. Participants also discussed a major day-to-day pain point: Terraform applies in dev taking a long time, especially for Lambda-heavy changes, and brainstormed ways to speed up local iteration and make the process more consistent.\n\nTopics: onboarding, on-call, incident response, Terraform/dev workflow, Lambda deployments, runbooks, engineering hiring\n\nDecisions:\n- New engineers will be onboarded with short, high-level walkthroughs of infra, Electron, and backend architecture, plus hands-on deployment/product work.\n- A runbook will be created in Notion for common on-call tasks such as searching logs and troubleshooting.\n- The team will add more people to the on-call rotation and notify the group once the rotation is updated.\n- The team will discuss the slow Terraform/dev workflow offline and try a low-cost improvement first, including the idea of auto-deploying dev environments at 5AM.\n- On-call handling will favor escalation/pair-debugging when the person on call lacks context rather than expecting them to fully fix every issue alone.\n\nAction items:\n- Jim Fisher: Work out how to add everyone to the on-call rotation and send a short update once done.\n- Team: Create a Notion runbook for on-call troubleshooting steps and keep adding to it as new issues come up.\n- Team: Discuss and prototype a faster dev/Terraform workflow, including the proposal to refresh dev environments automatically at 5AM.\n- Team: Plan and deliver short onboarding walkthroughs covering infra, Electron, backend architecture, analytics tooling, and on-call basics.\n- Tikhon Belousko: Figure out how first-time on-call engineers should pair or escalate, including whether Incident.io can page a second person.\n\nOpen questions:\n- How should first-time on-call engineers be paired with a second person in practice?\n- What is the best way to reduce Terraform apply time in dev, especially for Lambda-heavy changes?\n- Should dev environments be auto-refreshed at 5AM, and if so, for whom should this be optional?\n- How should Tom be incorporated into on-call given his familiarity with backend debugging and operational tooling?\n- What is the right approach for handling database migrations in dev so they do not force repeated long Terraform applies?",
+          "mode": "summary"
+        }
+      },
+      {
+        "toolName": "searchMeetingSummaries",
+        "args": {
+          "query": "Eng Circle engineering pain points onboarding technical debt dev infra complaints scaling team disagreements",
+          "k": 10
+        },
+        "result": [
+          {
+            "meetingId": "ec99a039-20b1-4de0-af9d-754df0533008",
+            "title": "🍪 Eng Circle",
+            "date": "2025-02-10",
+            "participants": [
+              "Vas Zhovner",
+              "Nyal Sadiq",
+              "Tikhon Belousko",
+              "Jonathan Mendoza",
+              "Jim Fisher",
+              "Jonathan Kim",
+              "Robert Shin",
+              "Tph"
+            ],
+            "summary": "The meeting focused on engineering onboarding and on-call processes for the growing team. Participants also discussed a major day-to-day pain point: Terraform applies in dev taking a long time, especially for Lambda-heavy changes, and brainstormed ways to speed up local iteration and make the process more consistent."
+          },
+          {
+            "meetingId": "83a410ed-3d91-4a66-b66a-32aee3402dbe",
+            "title": "Metrics and strategy discussion",
+            "date": "2025-05-28",
+            "participants": [
+              "Chris Pedregal"
+            ],
+            "summary": "The discussion focused on hiring strategy for engineering recruiters and talent operations, along with the state of the interview process and employer brand. They also revisited the participant’s prior decision to decline the role, the reasons behind it, and whether the opportunity could still be a fit given the current team and growth needs."
+          },
+          {
+            "meetingId": "124b8b3e-14ca-4b7d-b9c2-75a1322e144a",
+            "title": "Bi-Weekly Dream Team",
+            "date": "2025-04-23",
+            "participants": [
+              "Jo Barrow",
+              "Chris Pedregal",
+              "Tom Ladds",
+              "Vas Zhovner"
+            ],
+            "summary": "The team reviewed hiring progress and agreed that engineering hiring should remain the top priority, especially backend roles, while frontend is lower priority and AI/iOS are not urgent. They also discussed using events, direct outreach, agency support, and content/blogs to build a stronger hiring funnel, plus a lightweight culture-fit process to reduce time spent on later-stage interviews."
+          },
+          {
+            "meetingId": "9f8c0c27-4b09-4a97-9ba5-2a0f9adc93b1",
+            "title": "Watch Nyal do common CX stuff",
+            "date": "2025-05-15",
+            "participants": [
+              "Ryan Francis",
+              "Nyal Sadiq",
+              "Sam Tucker",
+              "Shreman Shrestha",
+              "Vicky Firth"
+            ],
+            "summary": "The meeting focused on the need for better internal CX and sales tooling to manage customer accounts, users, plans, and billing information more efficiently. The participants discussed building scripts and potentially a larger internal admin tool to handle common tasks like adding users, changing roles, deactivating accounts, transferring subscriptions, and managing workspace expansions or upgrades. They also briefly touched on recent launch activity, inbound volume, and using future discussions to work through tactical deal and operations scenarios."
+          },
+          {
+            "meetingId": "18a0bfef-112b-46e4-9676-833117ddb085",
+            "title": "Vicky/Vas hiring chat!",
+            "date": "2025-04-02",
+            "participants": [
+              "Vicky Firth",
+              "Vas Zhovner"
+            ],
+            "summary": "Vicky and Vas discussed hiring plans in anticipation of increased inbound support from iOS and Windows launches. Vicky outlined a need for either a more technical CX/support hire to handle logs, troubleshooting, install issues, and IT-style customer problems, or a less technical support person with engineering as an escalation path. They also noted a previously mentioned interest in hiring a QA engineer and considered whether that role could overlap with the support/technical support need."
+          },
+          {
+            "meetingId": "105af04f-01bd-4b51-86a9-8793a385e823",
+            "title": "🍪 Eng Circle",
+            "date": "2024-12-09",
+            "participants": [
+              "Vas Zhovner",
+              "Nyal Sadiq",
+              "Tikhon Belousko",
+              "Jonathan Mendoza",
+              "Jim Fisher"
+            ],
+            "summary": "The meeting focused first on on-call operations and incident handling, including how pages are acknowledged, escalated, and documented. The second major topic was the new cash/state synchronization architecture, where Jim explained that the main process is now the source of truth and window updates are dispatched as actions, with discussion of selectors and async store updates. The group also briefly noted plans to revisit offline mode and broader synchronization design in a future discussion."
+          },
+          {
+            "meetingId": "c3956592-a8d0-427f-b3c4-59132634818b",
+            "title": "Standup",
+            "date": "2025-02-07",
+            "participants": [
+              "Vas Zhovner"
+            ],
+            "summary": "The team discussed a mix of product, engineering, hiring, and operations updates. Main themes included API gateway rollout, prompt/context variable work, UI bug fixes, Notion integration, compliance/legal tasks, hiring outreach, and planning for an upcoming office event and CSB announcement."
+          },
+          {
+            "meetingId": "d87cc517-beb9-4d68-bce8-2bf07a6ccd37",
+            "title": "Andy Workspace feedback",
+            "date": "2024-12-04",
+            "participants": [
+              "Sam Stephenson",
+              "Andy Abramson"
+            ],
+            "summary": "Sam walked Andy through prototype screens for a team/workspace flow in Granola and asked for feedback on onboarding, permissions, settings, and pricing. Andy strongly validated the mobile app and the core product, while emphasizing that the company should be much more explicit about privacy, sharing, and what the product does and does not do. He also gave detailed advice on enterprise segmentation, granular access control, and pricing strategy."
+          },
+          {
+            "meetingId": "93cdd633-226f-420e-9870-264017f57aa1",
+            "title": "CX / Sales - internal tooling",
+            "date": "2025-05-20",
+            "participants": [
+              "Sam Tucker",
+              "Ryan Francis",
+              "Shreman Shrestha",
+              "Vicky Firth"
+            ],
+            "summary": "The group discussed building better internal tooling in Retool for CX and Sales to reduce manual work handling account, workspace, and user management tasks. They prioritized the need for a view-first workspace management tool, with related functionality such as feature flags, admin settings, subscription state, and usage/product signals, and noted that some lower-priority document-related tasks already have scripts or workarounds."
+          },
+          {
+            "meetingId": "188e1db0-b294-4c00-964c-ffc6e7cfbf45",
+            "title": "Dynamic : Attio Wishlist",
+            "date": "2025-05-27",
+            "participants": [
+              "Ryan Francis",
+              "Shreman Shrestha",
+              "Sam Stephenson",
+              "Dakota McKenzie",
+              "Chris Pedregal",
+              "Ben Cappellacci"
+            ],
+            "summary": "The meeting focused on defining what Attio should support as the sales team scales, with an emphasis on CRM requirements, forecasting, and operational rigor. Dakota advised keeping the CRM simple, using the warehouse for richer customer/user data, and manually tracking key reporting inputs first so the team can validate what is actually useful before automating it. The group also discussed deal stages, legal/security tracking, and how to improve visibility into pipeline health and top-of-funnel activity."
+          }
+        ]
+      }
+    ],
+    "citedMeetingTitles": [
+      "DLBIA: OKRs and process",
+      "Standup",
+      "Standup + Ka-ching Weekly",
+      "Dynamic : Granola // Weekly GTM",
+      "🍪 Eng Circle"
+    ],
+    "durationMs": 32809
+  },
+  {
+    "queryId": "open-02",
+    "category": "open-ended",
+    "query": "What are the most common concerns enterprise customers raise about Granola during sales conversations?",
+    "rewrittenQuery": "What are the most common concerns enterprise customers raise about Granola during sales conversations?",
+    "retrievedSources": [
+      {
+        "meetingId": "6b64ca18-1cf5-453e-93d2-8a3a1f7b4352",
+        "title": "Ankita Bajaj and Shreman Shrestha",
+        "date": "2025-05-09",
+        "score": 0.55,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Is supposed to be stored in India.\nThem: By law.\nMe: By law.\nThem: So, I mean, yeah, so that's that. But from that. Viewpoint like this one to understand. Like. Like where is the data deciding at "
+        ]
+      },
+      {
+        "meetingId": "97bca40f-1165-4a21-ad07-aeba91816180",
+        "title": "15 Min Meeting between Shreman Shrestha and Nikki Cornell",
+        "date": "2025-02-14",
+        "score": 0.44170500616758135,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Them: We realized that this is definitely gonna be a a good speed boost for at least the meeting heavy folks at Digits. We kinda just wanted to move forward as quickly as possible. I sit in a little b",
+          "Them: That that come up with a platform like Ranola. So That's kind of, you know, the the purpose of this call. Like, we definitely wanna move forward. I think we're figuring out, does the business ti",
+          "Me: For business, you'd have to opt out. The only third party would be Deepgram. We anyways have like enterprise agreements with OpenAI and Anthropic where, like, they don't train, it's only Deepgram "
+        ]
+      },
+      {
+        "meetingId": "af557e8b-afd7-4048-9743-df197849f4b9",
+        "title": "Rachel Salazar and Shreman Shrestha",
+        "date": "2025-04-22",
+        "score": 0.436331063176493,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: Hey, Rachel. Now, Rachel, can you hear me?\nThem: Hi. Can you hear me, Shriven?\nMe: Yes. I can. How are you doing?\nThem: Good. Good. So I've got a weird gap all day today on my Zoom calls. All of t"
+        ]
+      },
+      {
+        "meetingId": "d7118a94-3c19-4adb-91c7-cd2e318d2920",
+        "title": "Dynamic : Granola // Weekly GTM",
+        "date": "2025-06-02",
+        "score": 0.43048521751949176,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Them: Yeah. Or have them explain you why they need it. We don't really know why they need it. They just ask for it. And said, yeah, we can extend it. But it's like you guys are already using it.\nMe: I"
+        ]
+      },
+      {
+        "meetingId": "b8136b76-461d-4ebd-881d-c29959dca2e2",
+        "title": "Spotlight AR - Jennifer Sheffield and Ryan Francis",
+        "date": "2025-05-27",
+        "score": 0.4278930154125096,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Them: Hi, Ryan.\nMe: Hi, Jennifer.\nThem: I didn't\nMe: Are you?\nThem: I'm good. I'm in my car because today is the first day of summer, and I was trying to figure out kids.\nMe: Oh, is is it a first day ",
+          "Me: That's something that you're considering.\nThem: yeah. That would be great. And I'm almost to the office, so I'll be on my computer soon. Just FYI. It'd be your, like, movement happening.\nMe: Okay."
+        ]
+      },
+      {
+        "meetingId": "ed2f3203-5792-45af-96f6-c57408f24419",
+        "title": "❇️ 20-min chat with Tikhon (Angelo Sasso)",
+        "date": "2025-02-24",
+        "score": 0.41156696901117545,
+        "chunkCount": 1,
+        "excerptSnippets": [
+          "Me: What is it for you guys? Oh,\nThem: He was like, Oh, there we go. Moving. Yeah. I think from, like, an enterprise the sales development stuff is is the most important, I think. A combination of tha"
+        ]
+      },
+      {
+        "meetingId": "c0b2606e-51a0-463c-877b-6bf9007f0fc5",
+        "title": "15 Min Meeting between Shreman Shrestha and Aaron Baideme",
+        "date": "2025-03-26",
+        "score": 0.4022590689077754,
+        "chunkCount": 2,
+        "excerptSnippets": [
+          "Me: I can fill in here. So anyone can opt out of model training. It should take, like, two clicks. Any individual user can do that. For people on the enterprise plan, everyone on your team is, like, d",
+          "Me: Yeah. So on business, you'll be able to collaborate with your team We're launching like, essentially, we haven't called haven't decided on a name yet, but it'll be some version of, like, folders. "
+        ]
+      },
+      {
+        "meetingId": "75c0dfcd-5197-4c2b-b6e6-bce0f0cc9bff",
+        "title": "Granola <> WorkOS",
+        "date": "2025-04-30",
+        "score": 0.37750934484993154,
+        "chunkCount": 3,
+        "excerptSnippets": [
+          "Them: Yeah. It depends a lot.\nMe: I'll pause here. Yeah.\nThem: A lot on how stuff's dealt, you're just adding SSO, to your service, you already have some basic auth built into it. It takes a couple da",
+          "Me: Yeah.\nThem: Y'all aren't jumping on it. We usually see companies rush towards it, kind of the opposite.\nMe: Yeah. I don't think it's the focus right now. I think there's probably two core things t",
+          "Them: I guess my sorry to interrupt. My my question more is here, like,\nMe: This\nThem: how are you setting your enterprise roadmap? How do you know what is the right things to do for enterprise is the"
+        ]
+      }
+    ],
+    "finalAnswer": "The most common enterprise concerns in the sales conversations are:\n\n1. **Security, privacy, and AI model training**\n   - This comes up repeatedly as the first-order concern: customers want to know whether meeting notes/transcripts are used for model training, whether data is shared with third-party AI providers, and whether admins can enforce opt-out across the whole company.\n   - Several customers specifically asked about “sensitive data” exposure and third-party processing, with Granola positioning Enterprise as useful when companies need model training off by default or centrally enforced [15 Min Meeting between Shreman Shrestha and Aaron Baideme, 2025-03-26], [15 Min Meeting between Shreman Shrestha and Nikki Cornell, 2025-02-14], [Spotlight AR - Jennifer Sheffield and Ryan Francis, 2025-05-27].\n\n2. **SOC 2 / ISO / security documentation**\n   - Procurement and compliance buyers frequently ask whether Granola has SOC 2, ISO audits, a trust portal, or security reports they can review.\n   - This shows up both in direct procurement conversations and GTM discussions as a major blocker or validation step for enterprise adoption [Rachel Salazar and Shreman Shrestha, 2025-04-22], [15 Min Meeting between Shreman Shrestha and Nikki Cornell, 2025-02-14], [Dynamic : Granola // Weekly GTM, 2025-06-02].\n\n3. **Consent and recording/notification expectations**\n   - Because Granola captures meeting context without the heavy “recording bot” experience, customers ask how consent should work, whether participants need to be notified, and whether Granola can support automatic notifications.\n   - One customer liked that Granola does not interrupt meetings, but still wanted clarity on “general understanding” and consent collection [15 Min Meeting between Shreman Shrestha and Nikki Cornell, 2025-02-14]. Another conversation identified automatic notification as an enterprise-relevant feature for companies with higher compliance needs [15 Min Meeting between Shreman Shrestha and Aaron Baideme, 2025-03-26].\n\n4. **Admin controls and sharing governance**\n   - Enterprise buyers want centralized controls: who can share notes, whether links can be public, whether sharing can be restricted to the company, and whether admins can set defaults across a large workspace.\n   - Granola’s Enterprise plan is often explained around granular admin controls, company-only sharing, and enforcing policies across many users [Ankita Bajaj and Shreman Shrestha, 2025-05-09], [15 Min Meeting between Shreman Shrestha and Aaron Baideme, 2025-03-26].\n\n5. **Data residency**\n   - Some customers ask where data is stored, and in at least one case Indian data residency was raised as a legal requirement. Granola stated data resided in AWS servers in the U.S. and that non-U.S. data centers were not currently available, making this a potential non-negotiable blocker for some buyers [Ankita Bajaj and Shreman Shrestha, 2025-05-09].\n\n6. **Data retention, deletion, and export**\n   - Regulated customers ask about retention controls: auto-deletion, exports, and how meeting notes can be managed if they have compliance obligations. This was described as something Granola hears “a fair bit” from regulated companies [15 Min Meeting between Shreman Shrestha and Aaron Baideme, 2025-03-26].\n\n7. **Business vs. Enterprise value / pricing justification**\n   - Customers often ask what they actually get for Enterprise versus Business, especially because the price jump is large. The recurring question is whether they truly need Enterprise or can start with Business.\n   - Sales responses often frame Enterprise as mainly for stronger compliance/admin needs, while Business may be enough if those controls are not required [Rachel Salazar and Shreman Shrestha, 2025-04-22], [Ankita Bajaj and Shreman Shrestha, 2025-05-09], [15 Min Meeting between Shreman Shrestha and Aaron Baideme, 2025-03-26].\n\n8. **Enterprise-readiness features like SSO, audit logs, and broader IT controls**\n   - In broader enterprise-roadmap conversations, SSO, audit logs, self-hosting, bring-your-own-keys, and similar “classical enterprise” features are discussed as expected by enterprise buyers, though Granola was still early in building them out at the time [Granola <> WorkOS, 2025-04-30].\n\nIn short: the dominant pattern is that enterprise customers like the product, but procurement, legal, IT, and compliance teams focus on **security/privacy, model training, SOC 2, consent, admin controls, data residency, retention, and whether Enterprise is worth the higher price**.\n\nSources:\n- [Ankita Bajaj and Shreman Shrestha, 2025-05-09]\n- [15 Min Meeting between Shreman Shrestha and Nikki Cornell, 2025-02-14]\n- [Rachel Salazar and Shreman Shrestha, 2025-04-22]\n- [Dynamic : Granola // Weekly GTM, 2025-06-02]\n- [Spotlight AR - Jennifer Sheffield and Ryan Francis, 2025-05-27]\n- [15 Min Meeting between Shreman Shrestha and Aaron Baideme, 2025-03-26]\n- [Granola <> WorkOS, 2025-04-30]",
+    "toolCalls": [],
+    "toolResults": [],
+    "citedMeetingTitles": [
+      "15 Min Meeting between Shreman Shrestha and Aaron Baideme",
+      "15 Min Meeting between Shreman Shrestha and Nikki Cornell",
+      "Spotlight AR - Jennifer Sheffield and Ryan Francis",
+      "Rachel Salazar and Shreman Shrestha",
+      "Dynamic : Granola // Weekly GTM",
+      "Ankita Bajaj and Shreman Shrestha",
+      "Granola <> WorkOS"
+    ],
+    "durationMs": 19831
+  }
+]

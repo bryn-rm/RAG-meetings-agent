@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { streamText, type CoreMessage } from "ai";
+import { generateText, type CoreMessage } from "ai";
 import type { EvalQuery, RunResult, RetrievedSourceLite, ToolInvocation, ToolResult } from "./types";
 import { getChatModel } from "../lib/llm";
 import { rewriteToStandaloneQuery } from "../lib/conversation/rewriteQuery";
@@ -8,7 +8,7 @@ import { retrieveContext } from "../lib/retrieval/index";
 import { buildSystemPrompt } from "../lib/prompts";
 import { agentTools } from "../lib/agent/tools";
 
-const QUERY_TIMEOUT_MS = 60_000;
+const QUERY_TIMEOUT_MS = 180_000;
 
 // Extract [Title, YYYY-MM-DD] and [Title] patterns from the answer.
 function extractCitedTitles(answer: string): string[] {
@@ -25,8 +25,11 @@ async function runQuery(q: EvalQuery): Promise<RunResult> {
   const start = Date.now();
   const messages: CoreMessage[] = [{ role: "user", content: q.query }];
 
+  const t0 = Date.now();
   const rewrittenQuery = await rewriteToStandaloneQuery(messages);
+  process.stderr.write(`  rewrite: ${Date.now() - t0}ms\n`);
 
+  const t1 = Date.now();
   const sources = await retrieveContext(rewrittenQuery, {
     semanticK: 40,
     keywordK: 40,
@@ -35,6 +38,7 @@ async function runQuery(q: EvalQuery): Promise<RunResult> {
     maxChunksPerMeeting: 3,
     maxTokens: 10_000,
   });
+  process.stderr.write(`  retrieve: ${Date.now() - t1}ms\n`);
 
   const retrievedSources: RetrievedSourceLite[] = sources.map((s) => ({
     meetingId: s.meetingId,
@@ -42,7 +46,7 @@ async function runQuery(q: EvalQuery): Promise<RunResult> {
     date: s.date,
     score: s.score,
     chunkCount: s.excerpts.length,
-    excerptSnippets: s.excerpts.map((e) => e.text.slice(0, 200)),
+    excerptSnippets: s.excerpts.map((e) => e.text.slice(0, 1500)),
   }));
 
   const system = buildSystemPrompt({
@@ -51,7 +55,8 @@ async function runQuery(q: EvalQuery): Promise<RunResult> {
     rewrittenQuery,
   });
 
-  const result = streamText({
+  const t2 = Date.now();
+  const result = await generateText({
     model: getChatModel(),
     system,
     messages,
@@ -59,8 +64,10 @@ async function runQuery(q: EvalQuery): Promise<RunResult> {
     maxSteps: 5,
     temperature: 0.3,
   });
+  process.stderr.write(`  generate: ${Date.now() - t2}ms (${result.steps.length} steps)\n`);
 
-  const [finalText, allSteps] = await Promise.all([result.text, result.steps]);
+  const finalText = result.text;
+  const allSteps = result.steps;
 
   const toolCalls: ToolInvocation[] = allSteps.flatMap((step) =>
     step.toolCalls.map((tc) => ({

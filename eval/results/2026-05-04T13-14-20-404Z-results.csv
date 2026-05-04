@@ -1,0 +1,7 @@
+id,category,recall_at_k,mrr,keyword_coverage,citation_fabrication,tool_calls,correctness,groundedness,coverage,failure_flags,error
+"ret-01","retrieval","1.00","0.20","1.00","0","0","4","3","n/a","insufficient_grounding",""
+"ret-02","retrieval","1.00","1.00","1.00","0","0","4","2","n/a","insufficient_grounding|hallucination",""
+"lat-01","lateral","0.00","n/a","n/a","0","6","5","4","5","",""
+"lat-02","lateral","0.00","n/a","n/a","1","6","3","3","3","missed_required_fact|insufficient_grounding",""
+"open-01","open-ended","n/a","n/a","n/a","0","6","5","4","5","",""
+"open-02","open-ended","n/a","n/a","n/a","0","0","3","2","4","hallucination|insufficient_grounding",""
