@@ -1,7 +1,7 @@
 import { loadIndex } from "./loader";
 import { embedQueryText, semanticSearchChunks, semanticSearchSummaries } from "./semantic";
 import { keywordSearchChunks } from "./keyword";
-import { countTokens } from "../chunking";
+import { countTokensApprox } from "../tokenCountApprox";
 import type { ChunkHit, MeetingSummary, RetrievedSource, SummaryHit } from "../types";
 
 function formatStructuredSummary(meeting: MeetingSummary): string {
@@ -226,7 +226,7 @@ export async function retrieveContext(
     if (picked.length === 0 && matchedBySummary && meeting) {
       // Surface the full structured summary (same format as getMeetingContext mode="summary").
       summarySnippet = formatStructuredSummary(meeting);
-      const snippetTokens = countTokens(summarySnippet);
+      const snippetTokens = countTokensApprox(summarySnippet);
       if (usedTokens + snippetTokens > maxTokens) break;
       usedTokens += snippetTokens;
     }

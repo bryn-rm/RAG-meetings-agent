@@ -1,7 +1,7 @@
 import { generateText } from "ai";
 import type { CoreMessage } from "ai";
 import { getUtilityModel } from "../llm";
-import { countTokens } from "../chunking";
+import { countTokensApprox } from "../tokenCountApprox";
 
 // Keep the most recent N turns verbatim and summarize everything before that.
 // The summary is for continuity only — the system prompt makes clear it's not evidence.
@@ -24,7 +24,7 @@ function approxTokens(messages: CoreMessage[]): number {
             .filter((p) => p.type === "text")
             .map((p: { type: string; text?: string }) => p.text || "")
             .join(" ");
-    total += countTokens(text);
+    total += countTokensApprox(text);
   }
   return total;
 }
