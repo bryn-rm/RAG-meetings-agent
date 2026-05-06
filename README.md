@@ -267,7 +267,7 @@ data/
 
 ## Notes on AI-assisted development
 
-This project was built with substantial AI assistance (Claude Code). Notable patterns:
+This project was built with AI assistance (Claude Code). Notable patterns:
 - The architectural framing (constrained tool-using RAG vs. fully autonomous loop) was a back-and-forth with another model (ChatGPT) acting as a critic on an earlier plan. The final design pulls the best from both: automatic hybrid retrieval (deterministic) + tools available for follow-up (agentic when it helps).
 - I implemented the BM25, the chunking heuristics, and the merge/score/pack logic with line-by-line review — those are the components that most affect quality and are hardest to debug if generated quickly.
 - The dataset adapter is intentionally hand-friendly: one function, clearly commented, designed to be the single point of change when the real Granola dataset is wired up.
