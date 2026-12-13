@@ -1,4 +1,4 @@
-# Granola Meetings Agent
+# Meetings Agent
 
 A multi-turn AI chat agent that retrieves and selects relevant context across a corpus of ~900 meeting transcripts.
 
